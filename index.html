@@ -34,7 +34,7 @@ h1 .ver{font-size:13px;letter-spacing:0;color:var(--mut);margin-left:6px;white-s
 canvas#cv{display:block;width:100%;aspect-ratio:2/1;image-rendering:pixelated;touch-action:none}
 .hide{display:none!important}
 </style>
-<header><h1>剣道 <span>二本</span>勝負<small class="ver">v1.5</small></h1><div id="st"></div><button id="bBgm" aria-expanded="false" aria-controls="vol">音量</button><button id="bQuit" class="hide">メニュー</button></header>
+<header><h1>剣道 <span>二本</span>勝負<small class="ver">v1.6</small></h1><div id="st"></div><button id="bBgm" aria-expanded="false" aria-controls="vol">音量</button><button id="bQuit" class="hide">メニュー</button></header>
 <div id="vol" class="hide"><label for="vBgm">BGM</label><input id="vBgm" type="range" min="0" max="100" step="5"><output id="oBgm"></output><label for="vSe">効果音</label><input id="vSe" type="range" min="0" max="100" step="5"><output id="oSe"></output></div>
 <div class="stage"><canvas id="cv" width="960" height="480"></canvas></div>
 
@@ -127,7 +127,7 @@ kbd{border:1px solid #6d4a30;border-radius:4px;padding:0 5px;background:#2d1e14;
 </section>
 <section class="help">
   <div><h3>三すくみ</h3><ul><li><b>面</b>：遠くまで届くが出が遅い。胴の間合いの外から勝てる</li><li><b>胴</b>：出が速い。届く距離は短い</li><li><b>面を防ぐ構え</b>（押しっぱなし）：面を受け止め、相手をよろけさせる。胴には負ける</li><li><b>胴を防ぐ構え</b>（押しっぱなし）：胴を受け止め、相手をよろけさせる。面には負ける</li><li><b>ステップ</b>：ステップしている間は、どんな技も当たらない</li><li><b>かあか</b>：足も打ちもゆっくりだけど、間合いは少し広い</li><li><b>きゃびん</b>：足と打ちが速く、面を防ぐ構えで面を受けると<b>返し面</b>で一本</li></ul></div>
-  <div><h3>必殺技（10秒に1回・得点板の下のゲージ）</h3><ul><li><b>せい「横一閃」</b>：横に長いリーチ。面と胴に勝つ</li><li><b>じじい「トラック暴走」</b>：じじいが消えて、トラックが画面の端まで走る。当たった相手は少しのあいだ動けなくなり、じじいが目の前に出てくる。構えでは防げないが、前へのステップでよけられる。7秒ごとに使えて、毎本ゲージ満タンで始まる</li><li><b>きゃびん「絶対防御」</b>：2秒間バリアをはって、面・胴・必殺技・インク・犬とうさぎまで全部ふせぐ。インクのほかは、<b>カウンター</b>で一本を取り返す。出している間は動けない。出す瞬間と、消えた直後はスキがある</li><li><b>かあか「突き」</b>：前に飛びながら突く。面・胴・必殺技に勝つが、外すと2秒動けない。どちらの構えでも防げて、ステップでもよけられる</li><li><b>てつお「インクぶちまけ」</b>：浴びた相手は5秒間、どのボタンを押しても何が起きるか分からなくなる（構えでも防げない）</li><li><b>ちち</b>：面は前に大きく跳んで打つ飛び込み面。遠くから届くが、跳んでいる間はスキだらけ</li><li><b>ちち「もふもふ突撃」</b>：0.75秒指さしてから、犬とうさぎが突っ込んで、どんな行動にも勝つ。届くのは飛び込み面の1.5倍まで。試合が始まって5秒たつと使える。<b>1試合に1回だけ</b>。指さしている間に打たれると、一本にはならないが技が取り消される（使ったことになる）</li></ul></div>
+  <div><h3>必殺技（10秒に1回・得点板の下のゲージ）</h3><ul><li><b>せい「横一閃」</b>：横に長いリーチ。面と胴に勝つ</li><li><b>じじい「トラック暴走」</b>：じじいが消えて、トラックが画面の3分の1だけ走る。当たった相手は少しのあいだ動けなくなり、じじいが目の前に出てくる。どちらの構えでも防げて、ステップでもよけられる</li><li><b>きゃびん「絶対防御」</b>：2秒間バリアをはって、面・胴・必殺技・インク・犬とうさぎまで全部ふせぐ。インクのほかは、<b>カウンター</b>で一本を取り返す。出している間は動けない。出す瞬間と、消えた直後はスキがある</li><li><b>かあか「突き」</b>：前に飛びながら突く。面・胴・必殺技に勝つが、外すと2秒動けない。どちらの構えでも防げて、ステップでもよけられる</li><li><b>てつお「インクぶちまけ」</b>：浴びた相手は5秒間、どのボタンを押しても何が起きるか分からなくなる（構えでも防げない）</li><li><b>ちち</b>：面は前に大きく跳んで打つ飛び込み面。遠くから届くが、跳んでいる間はスキだらけ</li><li><b>ちち「もふもふ突撃」</b>：0.75秒指さしてから、犬とうさぎが突っ込んで、どんな行動にも勝つ。届くのは飛び込み面の1.5倍まで。試合が始まって5秒たつと使える。<b>1試合に1回だけ</b>。指さしている間に打たれると、一本にはならないが技が取り消される（使ったことになる）</li></ul></div>
   <div><h3>操作</h3><ul><li><kbd>←</kbd><kbd>→</kbd> 移動（すばやく2回でステップ。せいは2回目を押しっぱなしでダッシュ）　<kbd>J</kbd> 面　<kbd>K</kbd> 胴　<kbd>L</kbd>/<kbd>↑</kbd> 面を防ぐ構え　<kbd>;</kbd>/<kbd>↓</kbd> 胴を防ぐ構え　<kbd>I</kbd>/<kbd>Space</kbd> 必殺技</li><li>スマホは画面下のボタン</li><li>通信対戦では、画面下のボタンか <kbd>1</kbd>〜<kbd>6</kbd> で相手にエモートを送れる</li><li>ステージは横に広く、画面が二人を追いかけてスクロールする。離れられるのは画面の幅まで</li><li>先に二本取ったほうの勝ち。通信対戦は部屋をつくった人が左側</li></ul></div>
 </section>
 </div>
@@ -286,15 +286,15 @@ const mk=(x,f,c)=>({x,a:'idle',t:0,sc:0,hd:0,f,du:0,c,cd:c==='chi'?300:0});
 let mno=0;
 function newMatch(ch,stg){S={mn:++mno,ph:'ready',tm:100,msg:'一本目',sub:'',ch,rnd:1,ev:evc,ek:'',ex:0,stg:stg===undefined?pickStage():stg,p:[mk(X0,1,ch[0]),mk(X1,-1,ch[1])]};camX=WW/2-W/2}
 function fx(k,x){S.ev=++evc;S.ek=k;S.ex=x}
-function resetPos(){S.pr=S.ct=null;S.p.forEach((q,i)=>{q.x=i?X1:X0;q.a='idle';q.t=0;q.hd=0;q.cf=0;if(q.c==='oji')q.cd=0/* じじいは毎本、必殺技が満タンで始まる */})}
+function resetPos(){S.pr=S.ct=null;S.p.forEach((q,i)=>{q.x=i?X1:X0;q.a='idle';q.t=0;q.hd=0;q.cf=0;})}
 const RND=['一本目','二本目','三本目'];
-const SP={kid:{s:10,a:8,r:24,rch:290,n:'横一閃',row:0},oji:{s:20,a:0,r:0,rch:0,n:'トラック暴走',row:1,cd:420},cab:{s:10,a:120,r:22,rch:0,n:'絶対防御',row:2},kaa:{s:12,a:10,r:10,rch:300,fly:240,n:'突き',row:3},chi:{s:45,a:0,r:44,rch:0,cd:300,n:'もふもふ突撃',row:4},tet:{s:20,a:10,r:26,rch:330,n:'インクぶちまけ',row:5}};
+const SP={kid:{s:10,a:8,r:24,rch:290,n:'横一閃',row:0},oji:{s:20,a:0,r:0,rch:0,n:'トラック暴走',row:1},cab:{s:10,a:120,r:22,rch:0,n:'絶対防御',row:2},kaa:{s:12,a:10,r:10,rch:300,fly:240,n:'突き',row:3},chi:{s:45,a:0,r:44,rch:0,cd:300,n:'もふもふ突撃',row:4},tet:{s:20,a:10,r:26,rch:330,n:'インクぶちまけ',row:5}};
 /* もふもふ突撃が届く距離は、ちちの飛び込み面の1.5倍 */
 const PETR=Math.round((ST.chi.rm+ST.chi.lunge)*1.5);
 /* カウンターの絵（counter.webp の2〜8コマ目）が切りかわる時間。CTA[3] で斬る */
 const CTA=[7,16,22,30,41,52];
-/* じじいのトラック: 1コマに進む距離と、当たった相手が動けない時間 */
-const TRV=24,DIZ=50;
+/* じじいのトラック: 1コマに進む距離、走る距離（画面の3分の1）、当たった相手が動けない時間 */
+const TRV=24,TRD=W/3,DIZ=50;
 const CF=300;
 const spd=q=>SP[q.c]||SP.kid,CD=600;
 const atkLen=q=>{if(q.a==='sp'&&(q.c==='chi'||q.c==='cab'||q.c==='oji'))return null;const c=st(q);return q.a==='men'?[c.ms,6]:q.a==='dou'?[c.ds,6]:q.a==='sp'?[spd(q).s,spd(q).a]:null};
@@ -336,8 +336,8 @@ function upd(q,n){
     case 'step':q.x+=q.sd*st(q).sp*2.6*(1-q.t/(STEPF+4));if(++q.t>=STEPF){q.a=q.c==='kid'&&(q.sd>0?n.r:n.l)?'dash':'idle';q.t=0}break;
     case 'dash':if(!(q.sd>0?n.r:n.l)){q.a='idle';q.t=0;break}if(n.m||n.d||n.g||n.h||n.s){q.a='idle';q.t=0;upd(q,n);break}q.x+=q.sd*st(q).sp*2.2;q.t++;break;
     case 'sp':{const p=spd(q);
-      if(q.c==='oji'){/* じじいが消えて、トラックが画面の端まで走る（q.tx はトラックの先頭） */
-        if(++q.t>=p.s){const o=S.p[1-S.p.indexOf(q)];q.a='trk';q.t=0;q.tx=q.x+q.f*60;q.te=Math.max(0,Math.min(WW,(q.x+o.x)/2+q.f*W/2))+q.f*470;fx('truck',q.x)}break}
+      if(q.c==='oji'){/* じじいが消えて、トラックが画面の3分の1だけ走る（q.tx はトラックの先頭） */
+        if(++q.t>=p.s){q.a='trk';q.t=0;q.tx=q.x+q.f*60;q.te=q.tx+q.f*TRD;fx('truck',q.x)}break}
       if(q.c==='chi'&&q.t===p.s-1&&!S.pr)S.pr={x:q.x+q.f*60,d:q.f,o:S.p.indexOf(q),l:PETR-144};if(p.fly&&actv(q)&&!q.hd){const o=S.p[1-S.p.indexOf(q)];q.x+=q.f*Math.max(0,Math.min(p.fly/p.a,Math.abs(o.x-q.x)-150))}
       if(++q.t>=p.s+p.a+Math.round(p.r*rec(q))){if(q.c==='kaa'&&!q.hd){q.a='tired';q.du=120}else q.a='idle';q.t=0}break}
     case 'trk':q.tx+=q.f*TRV;q.t++;break;
@@ -356,6 +356,7 @@ function trucks(){
     if(g<20&&g>-110&&o.a!=='step'&&o.a!=='trk'){
       const near=o.x-q.f*175;q.x=q.f>0?Math.max(q.x,near):Math.min(q.x,near);
       if(barr(o)){counter(i);return true}
+      if(isG(o.a)){q.a='stun';q.t=0;q.du=Math.round(32*rec(q));q.x-=q.f*30;clampP();fx('block',(q.x+o.x)/2);return true}
       q.a='stun';q.t=0;q.du=8;o.a='dizzy';o.t=0;o.du=DIZ;clampP();fx('crash',o.x);S.msg='ドーン！';S.mt=50;return true}
     if((q.te-q.tx)*q.f<=0){q.a='stun';q.t=0;q.du=18}}
   return false;
@@ -445,8 +446,8 @@ function cpu(me,op){
   if(S.ph!=='fight'){ai.hold=ai.wait=0;return o}
   if(ai.hold>0){ai.hold--;o[ai.hk]=1;return o}
   if(me.a!=='idle'&&me.a!=='walk'&&!isG(me.a))return o;
-  if(op.a==='trk'){const g=(me.x-op.tx)*op.f;if(g>20&&g<150&&R()<.09){if(to>0)o.sr=1;else o.sl=1}else if(g<-110&&d>mM)go(to);return o}
-  if(me.c==='oji'&&!me.cd&&d>170&&R()<.008){o.s=1;return o}
+  if(op.a==='trk'){const g=(me.x-op.tx)*op.f;if(g>20&&g<150&&R()<.14){if(R()<.5){if(to>0)o.sr=1;else o.sl=1}else{ai.hold=14;ai.hk=R()<.5?'g':'h';o[ai.hk]=1}}else if(g<-110&&d>mM)go(to);return o}
+  if(me.c==='oji'&&!me.cd&&d>170&&d<TRD+60&&R()<.008){o.s=1;return o}
   /* バリアが出ている相手には打たずに離れ、消えたところをねらう */
   if(barr(op)){if(op.t<SP.cab.s+SP.cab.a-12){if(d<mM+10)go(-to);else if(d>mM+50)go(to)}else if(d<mM)o.m=1;return o}
   if(me.c==='cab'&&!me.cd){
@@ -596,7 +597,8 @@ function fxEvent(k,x){
 }
 function fxState(){
   S.p.forEach((q,i)=>{const m=fxm[i],ch=S.ch[i],c=ST[ch]||ST.kid,f=q.f,x=q.x;
-    if(q.a!==m.a){if(q.a==='step'||q.a==='dash')fxAdd('dust',x-f*30,FL-18,{s:.9,f:-f,d:22});m.a=q.a;m.sig=''}
+    if(q.a==='trk')m.tx=q.tx;
+    if(q.a!==m.a){if(m.a==='trk')fxAdd('dust',m.tx-f*200,FL-60,{s:3,f,d:26});if(q.a==='step'||q.a==='dash')fxAdd('dust',x-f*30,FL-18,{s:.9,f:-f,d:22});m.a=q.a;m.sig=''}
     if(S.ph!=='fight'&&S.ph!=='ippon')return;
     const once=(g,fn)=>{if(m.sig.indexOf(g)<0){m.sig+=g;fn()}};
     if(q.a==='men'&&q.t>=c.ms-2)once('m',()=>{fxAdd('arcMen',x+f*(c.rm-120),FL-200,{f,s:1.7,d:16});if(c.lunge)fxAdd('dust',x-f*20,FL-18,{s:1.1,f:-f,d:24})});
