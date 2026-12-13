@@ -34,7 +34,7 @@ h1 .ver{font-size:13px;letter-spacing:0;color:var(--mut);margin-left:6px;white-s
 canvas#cv{display:block;width:100%;aspect-ratio:2/1;image-rendering:pixelated;touch-action:none}
 .hide{display:none!important}
 </style>
-<header><h1>剣道 <span>二本</span>勝負<small class="ver">v1.6</small></h1><div id="st"></div><button id="bBgm" aria-expanded="false" aria-controls="vol">音量</button><button id="bQuit" class="hide">メニュー</button></header>
+<header><h1>剣道 <span>二本</span>勝負<small class="ver">v1.7</small></h1><div id="st"></div><button id="bBgm" aria-expanded="false" aria-controls="vol">音量</button><button id="bQuit" class="hide">メニュー</button></header>
 <div id="vol" class="hide"><label for="vBgm">BGM</label><input id="vBgm" type="range" min="0" max="100" step="5"><output id="oBgm"></output><label for="vSe">効果音</label><input id="vSe" type="range" min="0" max="100" step="5"><output id="oSe"></output></div>
 <div class="stage"><canvas id="cv" width="960" height="480"></canvas></div>
 
@@ -127,7 +127,7 @@ kbd{border:1px solid #6d4a30;border-radius:4px;padding:0 5px;background:#2d1e14;
 </section>
 <section class="help">
   <div><h3>三すくみ</h3><ul><li><b>面</b>：遠くまで届くが出が遅い。胴の間合いの外から勝てる</li><li><b>胴</b>：出が速い。届く距離は短い</li><li><b>面を防ぐ構え</b>（押しっぱなし）：面を受け止め、相手をよろけさせる。胴には負ける</li><li><b>胴を防ぐ構え</b>（押しっぱなし）：胴を受け止め、相手をよろけさせる。面には負ける</li><li><b>ステップ</b>：ステップしている間は、どんな技も当たらない</li><li><b>かあか</b>：足も打ちもゆっくりだけど、間合いは少し広い</li><li><b>きゃびん</b>：足と打ちが速く、面を防ぐ構えで面を受けると<b>返し面</b>で一本</li></ul></div>
-  <div><h3>必殺技（10秒に1回・得点板の下のゲージ）</h3><ul><li><b>せい「横一閃」</b>：横に長いリーチ。面と胴に勝つ</li><li><b>じじい「トラック暴走」</b>：じじいが消えて、トラックが画面の3分の1だけ走る。当たった相手は少しのあいだ動けなくなり、じじいが目の前に出てくる。どちらの構えでも防げて、ステップでもよけられる</li><li><b>きゃびん「絶対防御」</b>：2秒間バリアをはって、面・胴・必殺技・インク・犬とうさぎまで全部ふせぐ。インクのほかは、<b>カウンター</b>で一本を取り返す。出している間は動けない。出す瞬間と、消えた直後はスキがある</li><li><b>かあか「突き」</b>：前に飛びながら突く。面・胴・必殺技に勝つが、外すと2秒動けない。どちらの構えでも防げて、ステップでもよけられる</li><li><b>てつお「インクぶちまけ」</b>：浴びた相手は5秒間、どのボタンを押しても何が起きるか分からなくなる（構えでも防げない）</li><li><b>ちち</b>：面は前に大きく跳んで打つ飛び込み面。遠くから届くが、跳んでいる間はスキだらけ</li><li><b>ちち「もふもふ突撃」</b>：0.75秒指さしてから、犬とうさぎが突っ込んで、どんな行動にも勝つ。届くのは飛び込み面の1.5倍まで。試合が始まって5秒たつと使える。<b>1試合に1回だけ</b>。指さしている間に打たれると、一本にはならないが技が取り消される（使ったことになる）</li></ul></div>
+  <div><h3>必殺技（10秒に1回・得点板の下のゲージ）</h3><ul><li><b>せい「横一閃」</b>：横に長いリーチ。面と胴に勝つ</li><li><b>じじい「トラック暴走」</b>：じじいが消えて、トラックが1画面ぶん走る。当たった相手は少しのあいだ動けなくなり、じじいが目の前に出てくる。どちらの構えでも防げて、ステップでもよけられる</li><li><b>きゃびん「絶対防御」</b>：2秒間バリアをはって、面・胴・必殺技・インク・犬とうさぎまで全部ふせぐ。インクのほかは、<b>カウンター</b>で一本を取り返す。出している間は動けない。出す瞬間と、消えた直後はスキがある</li><li><b>かあか「突き」</b>：前に飛びながら突く。面・胴・必殺技に勝つが、外すと2秒動けない。どちらの構えでも防げて、ステップでもよけられる</li><li><b>てつお「インクぶちまけ」</b>：浴びた相手は5秒間、構えもステップもできなくなる（きゃびんの絶対防御も出せない）。どちらの構えでも防げて、ステップでもよけられる</li><li><b>ちち</b>：面は前に大きく跳んで打つ飛び込み面。遠くから届くが、跳んでいる間はスキだらけ</li><li><b>ちち「もふもふ突撃」</b>：0.75秒指さしてから、犬とうさぎが突っ込んで、どんな行動にも勝つ。届くのは飛び込み面の1.5倍まで。試合が始まって5秒たつと使える。<b>1試合に1回だけ</b>。指さしている間に打たれると、一本にはならないが技が取り消される（使ったことになる）</li></ul></div>
   <div><h3>操作</h3><ul><li><kbd>←</kbd><kbd>→</kbd> 移動（すばやく2回でステップ。せいは2回目を押しっぱなしでダッシュ）　<kbd>J</kbd> 面　<kbd>K</kbd> 胴　<kbd>L</kbd>/<kbd>↑</kbd> 面を防ぐ構え　<kbd>;</kbd>/<kbd>↓</kbd> 胴を防ぐ構え　<kbd>I</kbd>/<kbd>Space</kbd> 必殺技</li><li>スマホは画面下のボタン</li><li>通信対戦では、画面下のボタンか <kbd>1</kbd>〜<kbd>6</kbd> で相手にエモートを送れる</li><li>ステージは横に広く、画面が二人を追いかけてスクロールする。離れられるのは画面の幅まで</li><li>先に二本取ったほうの勝ち。通信対戦は部屋をつくった人が左側</li></ul></div>
 </section>
 </div>
@@ -288,13 +288,13 @@ function newMatch(ch,stg){S={mn:++mno,ph:'ready',tm:100,msg:'一本目',sub:'',c
 function fx(k,x){S.ev=++evc;S.ek=k;S.ex=x}
 function resetPos(){S.pr=S.ct=null;S.p.forEach((q,i)=>{q.x=i?X1:X0;q.a='idle';q.t=0;q.hd=0;q.cf=0;})}
 const RND=['一本目','二本目','三本目'];
-const SP={kid:{s:10,a:8,r:24,rch:290,n:'横一閃',row:0},oji:{s:20,a:0,r:0,rch:0,n:'トラック暴走',row:1},cab:{s:10,a:120,r:22,rch:0,n:'絶対防御',row:2},kaa:{s:12,a:10,r:10,rch:300,fly:240,n:'突き',row:3},chi:{s:45,a:0,r:44,rch:0,cd:300,n:'もふもふ突撃',row:4},tet:{s:20,a:10,r:26,rch:330,n:'インクぶちまけ',row:5}};
+const SP={kid:{s:10,a:8,r:24,rch:345,n:'横一閃',row:0},oji:{s:20,a:0,r:0,rch:0,n:'トラック暴走',row:1},cab:{s:10,a:120,r:22,rch:0,n:'絶対防御',row:2},kaa:{s:12,a:10,r:10,rch:300,fly:240,n:'突き',row:3},chi:{s:45,a:0,r:44,rch:0,cd:300,n:'もふもふ突撃',row:4},tet:{s:20,a:10,r:26,rch:330,n:'インクぶちまけ',row:5}};
 /* もふもふ突撃が届く距離は、ちちの飛び込み面の1.5倍 */
 const PETR=Math.round((ST.chi.rm+ST.chi.lunge)*1.5);
 /* カウンターの絵（counter.webp の2〜8コマ目）が切りかわる時間。CTA[3] で斬る */
 const CTA=[7,16,22,30,41,52];
-/* じじいのトラック: 1コマに進む距離、走る距離（画面の3分の1）、当たった相手が動けない時間 */
-const TRV=24,TRD=W/3,DIZ=50;
+/* じじいのトラック: 1コマに進む距離、走る距離（1画面ぶん）、当たった相手が動けない時間 */
+const TRV=24,TRD=W,DIZ=50;
 const CF=300;
 const spd=q=>SP[q.c]||SP.kid,CD=600;
 const atkLen=q=>{if(q.a==='sp'&&(q.c==='chi'||q.c==='cab'||q.c==='oji'))return null;const c=st(q);return q.a==='men'?[c.ms,6]:q.a==='dou'?[c.ds,6]:q.a==='sp'?[spd(q).s,spd(q).a]:null};
@@ -336,7 +336,7 @@ function upd(q,n){
     case 'step':q.x+=q.sd*st(q).sp*2.6*(1-q.t/(STEPF+4));if(++q.t>=STEPF){q.a=q.c==='kid'&&(q.sd>0?n.r:n.l)?'dash':'idle';q.t=0}break;
     case 'dash':if(!(q.sd>0?n.r:n.l)){q.a='idle';q.t=0;break}if(n.m||n.d||n.g||n.h||n.s){q.a='idle';q.t=0;upd(q,n);break}q.x+=q.sd*st(q).sp*2.2;q.t++;break;
     case 'sp':{const p=spd(q);
-      if(q.c==='oji'){/* じじいが消えて、トラックが画面の3分の1だけ走る（q.tx はトラックの先頭） */
+      if(q.c==='oji'){/* じじいが消えて、トラックが1画面ぶん走る（q.tx はトラックの先頭） */
         if(++q.t>=p.s){q.a='trk';q.t=0;q.tx=q.x+q.f*60;q.te=q.tx+q.f*TRD;fx('truck',q.x)}break}
       if(q.c==='chi'&&q.t===p.s-1&&!S.pr)S.pr={x:q.x+q.f*60,d:q.f,o:S.p.indexOf(q),l:PETR-144};if(p.fly&&actv(q)&&!q.hd){const o=S.p[1-S.p.indexOf(q)];q.x+=q.f*Math.max(0,Math.min(p.fly/p.a,Math.abs(o.x-q.x)-150))}
       if(++q.t>=p.s+p.a+Math.round(p.r*rec(q))){if(q.c==='kaa'&&!q.hd){q.a='tired';q.du=120}else q.a='idle';q.t=0}break}
@@ -376,12 +376,9 @@ const LINES={tet:['インク、乾くまでじっとしててね','騎士の誇�
   oji:['安全運転で一本、いっちょあがりじゃ','荷物も一本も、時間どおりにお届けじゃ','車間距離が甘いのう','バック駐車より簡単じゃわい'],
   cab:['状況終了。訓練どおり','匍匐前進からやり直しだな','撤収！'],
   kaa:['デプロイ完了。本番障害ゼロ！','テスト全部グリーン！','そのスキ、仕様ですか？','リリースおめでとう、わたし']};
-function pickLine(w,l){if(w==='cab'&&l==='kid')return 'しまっちゃうよ？w';if(w==='kaa'&&l==='kid')return 'ねんねのじかんでしょ！';const a=LINES[w]||LINES.kid;return a[Math.floor(Math.random()*a.length)]}
-const CIN=['l','r','g','h','m','d','s','sl','sr'],COUT=['l','r','g','h','m','d','sl','sr'];
-function confuse(n,q){
-  if(!q.cmap||q.cf%45===0)q.cmap=CIN.map(()=>COUT[Math.floor(Math.random()*COUT.length)]);
-  const o={l:0,r:0,g:0,h:0,m:0,d:0,s:0,sl:0,sr:0};CIN.forEach((k,i)=>{if(n[k])o[q.cmap[i]]=1});return o;
-}
+function pickLine(w,l){if(w==='cab'&&l==='kid')return 'しまっちゃうよ？';if(w==='kaa'&&l==='kid')return 'ねんねのじかんでしょ！';const a=LINES[w]||LINES.kid;return a[Math.floor(Math.random()*a.length)]}
+/* インクを浴びている間は、構え・ステップ・きゃびんの絶対防御が使えない */
+const inked=(n,q)=>({...n,g:0,h:0,sl:0,sr:0,s:q.c==='cab'?0:n.s});
 function clash(){
   const [a,b]=S.p;S.p.forEach(q=>{q.hd=1;q.a='stun';q.t=0;q.du=Math.round(22*rec(q));q.x-=q.f*36});clampP();fx('clash',(a.x+b.x)/2);S.msg='相打ち';S.mt=50;
 }
@@ -403,7 +400,7 @@ function step(inp){
   }
   if(S.ph!=='fight')return;
   S.p.forEach(q=>{if(q.cd>0&&!q.used)q.cd--;if(q.cf>0)q.cf--});
-  S.p.forEach((q,i)=>upd(q,q.cf>0?confuse(inp[i],q):inp[i]));clampP();
+  S.p.forEach((q,i)=>upd(q,q.cf>0?inked(inp[i],q):inp[i]));clampP();
   /* 絶対防御のカウンター: 受け止めて力をため、走りこんで斬る（CTA の5コマ目で前に出る） */
   if(S.ct){const c=S.p[S.ct.i],o=S.p[1-S.ct.i];if(c.t>=CTA[2])c.x+=c.f*Math.max(0,Math.min(40,Math.abs(o.x-c.x)-170));if(--S.ct.n<=0){const i=S.ct.i;S.ct=null;ippon(i,'counter')}return}
   const [a,b]=S.p,d=Math.abs(b.x-a.x);
@@ -412,7 +409,7 @@ function step(inp){
   const A=S.p.map((q,i)=>actv(q)&&!q.hd&&d<=reach(q)&&S.p[1-i].a!=='step'&&S.p[1-i].a!=='trk');
   /* かあかの突きは、届いた瞬間にステップされていたら空振り */
   S.p.forEach((q,i)=>{if(q.a==='sp'&&q.c==='kaa'&&actv(q)&&!q.hd&&d<=reach(q)&&S.p[1-i].a==='step')q.t=spd(q).s+spd(q).a});
-  for(let i=0;i<2;i++){const q=S.p[i],o=S.p[1-i];if(A[i]&&mvk(q)==='sp_tet'){q.hd=1;A[i]=false;if(barr(o)){fx('block',o.x+o.f*110);S.msg='インクをふせいだ！';S.mt=60;continue}o.cf=CF;o.cmap=null;fx('ink',o.x);S.msg='インクまみれ！';S.mt=70}}
+  for(let i=0;i<2;i++){const q=S.p[i],o=S.p[1-i];if(A[i]&&mvk(q)==='sp_tet'){q.hd=1;A[i]=false;if(barr(o)){fx('block',o.x+o.f*110);S.msg='インクをふせいだ！';S.mt=60;continue}if(isG(o.a)){fx('block',o.x+o.f*60);S.msg='インクをふせいだ！';S.mt=60;continue}o.cf=CF;fx('ink',o.x);S.msg='インクまみれ！';S.mt=70}}
   if(A[0]&&A[1]){
     a.hd=b.hd=1;const r0=rel(mvk(a),mvk(b)),r1=rel(mvk(b),mvk(a));
     if(r0==='w'&&r1!=='w')return ippon(0,mvk(a));
@@ -444,8 +441,10 @@ function cpu(me,op){
   /* キャラごとの間合いで戦う */
   const mM=st(me).rm+(st(me).lunge||0)*.8,mD=st(me).rd,oM=st(op).rm+(st(op).lunge||0)*.8,oD=st(op).rd,longer=mM>oM+8;
   if(S.ph!=='fight'){ai.hold=ai.wait=0;return o}
+  if(me.cf>0)ai.hold=0;
   if(ai.hold>0){ai.hold--;o[ai.hk]=1;return o}
   if(me.a!=='idle'&&me.a!=='walk'&&!isG(me.a))return o;
+  if(op.a==='sp'&&op.c==='tet'&&op.t===9&&d<345&&!me.cf&&R()<.4){ai.hold=24;ai.hk=R()<.5?'g':'h';o[ai.hk]=1;return o}
   if(op.a==='trk'){const g=(me.x-op.tx)*op.f;if(g>20&&g<150&&R()<.14){if(R()<.5){if(to>0)o.sr=1;else o.sl=1}else{ai.hold=14;ai.hk=R()<.5?'g':'h';o[ai.hk]=1}}else if(g<-110&&d>mM)go(to);return o}
   if(me.c==='oji'&&!me.cd&&d>170&&d<TRD+60&&R()<.008){o.s=1;return o}
   /* バリアが出ている相手には打たずに離れ、消えたところをねらう */
@@ -607,7 +606,7 @@ function fxState(){
     if(q.a==='sp'){const p=SP[ch]||SP.kid;
       if(q.t<p.s&&q.t%6===0)fxAdd('aura',x,FL-120,{s:2.6,d:14,a:.8});
       if(q.t>=p.s)once('s',()=>{
-        if(ch==='kid')fxAdd('bolt',x+f*150,FL-130,{f,s:2.6,d:24});
+        if(ch==='kid')fxAdd('bolt',x+f*180,FL-130,{f,s:3.1,d:24});
         else if(ch==='kaa')fxAdd('wind',x+f*170,FL-140,{f,s:2.2,d:20});
       });
       if(p.fly&&q.t>=p.s&&q.t<p.s+p.a&&S.ph==='fight')once('f'+(q.t>>2),()=>fxAdd('dust',x-f*40,FL-18,{s:1.1,f:-f,d:20}))}
@@ -660,7 +659,7 @@ function drawP(q,ch,i){if(!q)return;
   if(isG(q.a)){const up=q.a==='guard',gy=FL-(up?205:90);cx.save();cx.translate(x+q.f*(up?50:38),gy);cx.scale(q.f,1);if(up)cx.rotate(-.75);cx.lineCap='round';cx.globalAlpha=.75+.25*Math.sin(Date.now()/90);
     cx.strokeStyle='rgba(70,150,255,.55)';cx.lineWidth=16;cx.beginPath();cx.arc(0,0,58,-.85,.85);cx.stroke();cx.strokeStyle='#d8f0ff';cx.lineWidth=5;cx.beginPath();cx.arc(0,0,58,-.85,.85);cx.stroke();cx.restore()}
   cx.fillStyle=i?'#f4f1ea':'#d2372e';cx.strokeStyle='#1a120c';cx.lineWidth=3;
-  if(q.cf>0){if(inkImg.complete&&inkImg.naturalWidth)cx.drawImage(inkImg,x-70+q.f*8,FL-250,140,140);cx.font='30px "DotGothic16",sans-serif';cx.textAlign='center';cx.lineWidth=5;cx.strokeStyle='#1a120c';const ss='？'+Math.ceil(q.cf/60);cx.save();cx.translate(x,FL-300);cx.rotate(Math.sin(Date.now()/200)*.3);cx.strokeText(ss,0,0);cx.fillStyle='#c9b8ff';cx.fillText(ss,0,0);cx.restore()}
+  if(q.cf>0){if(inkImg.complete&&inkImg.naturalWidth)cx.drawImage(inkImg,x-70+q.f*8,FL-250,140,140);cx.font='24px "DotGothic16",sans-serif';cx.textAlign='center';cx.lineWidth=5;cx.strokeStyle='#1a120c';const ss='まもれない！'+Math.ceil(q.cf/60);cx.save();cx.translate(x,FL-300);cx.rotate(Math.sin(Date.now()/200)*.08);cx.strokeText(ss,0,0);cx.fillStyle='#c9b8ff';cx.fillText(ss,0,0);cx.restore()}
   cx.beginPath();cx.moveTo(x-11,FL-284);cx.lineTo(x+11,FL-284);cx.lineTo(x,FL-268);cx.closePath();cx.stroke();cx.fill();
   let k='';const c=st(q);if(q.a==='men'&&q.t>=c.ms*.6&&q.t<c.ms+13)k='メーン!';if(q.a==='dou'&&q.t>=c.ds-2&&q.t<c.ds+18)k='ドー!';if(q.a==='sp'){const p=SP[ch]||SP.kid;if(q.t>=p.s-6&&q.t<p.s+Math.min(p.a,40)+12)k=p.n+'!'}if(q.a==='tired')k='ぜぇぜぇ…';
   if(k){cx.font='26px "DotGothic16",sans-serif';cx.textAlign='center';cx.lineWidth=5;cx.strokeStyle='#1a120c';cx.strokeText(k,x+q.f*40,FL-292);cx.fillStyle='#fff';cx.fillText(k,x+q.f*40,FL-292)}
