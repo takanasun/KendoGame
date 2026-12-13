@@ -34,7 +34,7 @@ h1 .ver{font-size:13px;letter-spacing:0;color:var(--mut);margin-left:6px;white-s
 canvas#cv{display:block;width:100%;aspect-ratio:2/1;image-rendering:pixelated;touch-action:none}
 .hide{display:none!important}
 </style>
-<header><h1>剣道 <span>二本</span>勝負<small class="ver">v1.4</small></h1><div id="st"></div><button id="bBgm" aria-expanded="false" aria-controls="vol">音量</button><button id="bQuit" class="hide">メニュー</button></header>
+<header><h1>剣道 <span>二本</span>勝負<small class="ver">v1.5</small></h1><div id="st"></div><button id="bBgm" aria-expanded="false" aria-controls="vol">音量</button><button id="bQuit" class="hide">メニュー</button></header>
 <div id="vol" class="hide"><label for="vBgm">BGM</label><input id="vBgm" type="range" min="0" max="100" step="5"><output id="oBgm"></output><label for="vSe">効果音</label><input id="vSe" type="range" min="0" max="100" step="5"><output id="oSe"></output></div>
 <div class="stage"><canvas id="cv" width="960" height="480"></canvas></div>
 
@@ -127,7 +127,7 @@ kbd{border:1px solid #6d4a30;border-radius:4px;padding:0 5px;background:#2d1e14;
 </section>
 <section class="help">
   <div><h3>三すくみ</h3><ul><li><b>面</b>：遠くまで届くが出が遅い。胴の間合いの外から勝てる</li><li><b>胴</b>：出が速い。届く距離は短い</li><li><b>面を防ぐ構え</b>（押しっぱなし）：面を受け止め、相手をよろけさせる。胴には負ける</li><li><b>胴を防ぐ構え</b>（押しっぱなし）：胴を受け止め、相手をよろけさせる。面には負ける</li><li><b>ステップ</b>：ステップしている間は、どんな技も当たらない</li><li><b>かあか</b>：足も打ちもゆっくりだけど、間合いは少し広い</li><li><b>きゃびん</b>：足と打ちが速く、面を防ぐ構えで面を受けると<b>返し面</b>で一本</li></ul></div>
-  <div><h3>必殺技（10秒に1回・得点板の下のゲージ）</h3><ul><li><b>せい「横一閃」</b>：横に長いリーチ。面と胴に勝つ</li><li><b>じじい「連撃」</b>：少し遠くまで届き、7秒ごとに使える。毎本、ゲージ満タンで始まる。構えと面に勝つ。胴・必殺技とはあいこ</li><li><b>きゃびん「絶対防御」</b>：2秒間バリアをはって、面・胴・必殺技・インク・犬とうさぎまで全部ふせぐ。竹刀や筆で打ってきた相手には、<b>カウンター</b>の面で一本。出している間は動けない。出す瞬間と、消えた直後はスキがある</li><li><b>かあか「突き」</b>：前に飛びながら突く。面・胴・必殺技に勝つが、外すと2秒動けない。どちらの構えでも防げて、ステップでもよけられる</li><li><b>てつお「インクぶちまけ」</b>：浴びた相手は5秒間、どのボタンを押しても何が起きるか分からなくなる（構えでも防げない）</li><li><b>ちち</b>：面は前に大きく跳んで打つ飛び込み面。遠くから届くが、跳んでいる間はスキだらけ</li><li><b>ちち「もふもふ突撃」</b>：0.75秒指さしてから、犬とうさぎが突っ込んで、どんな行動にも勝つ。届くのは飛び込み面の1.5倍まで。試合が始まって5秒たつと使える。<b>1試合に1回だけ</b>。指さしている間に打たれると、一本にはならないが技が取り消される（使ったことになる）</li></ul></div>
+  <div><h3>必殺技（10秒に1回・得点板の下のゲージ）</h3><ul><li><b>せい「横一閃」</b>：横に長いリーチ。面と胴に勝つ</li><li><b>じじい「トラック暴走」</b>：じじいが消えて、トラックが画面の端まで走る。当たった相手は少しのあいだ動けなくなり、じじいが目の前に出てくる。構えでは防げないが、前へのステップでよけられる。7秒ごとに使えて、毎本ゲージ満タンで始まる</li><li><b>きゃびん「絶対防御」</b>：2秒間バリアをはって、面・胴・必殺技・インク・犬とうさぎまで全部ふせぐ。インクのほかは、<b>カウンター</b>で一本を取り返す。出している間は動けない。出す瞬間と、消えた直後はスキがある</li><li><b>かあか「突き」</b>：前に飛びながら突く。面・胴・必殺技に勝つが、外すと2秒動けない。どちらの構えでも防げて、ステップでもよけられる</li><li><b>てつお「インクぶちまけ」</b>：浴びた相手は5秒間、どのボタンを押しても何が起きるか分からなくなる（構えでも防げない）</li><li><b>ちち</b>：面は前に大きく跳んで打つ飛び込み面。遠くから届くが、跳んでいる間はスキだらけ</li><li><b>ちち「もふもふ突撃」</b>：0.75秒指さしてから、犬とうさぎが突っ込んで、どんな行動にも勝つ。届くのは飛び込み面の1.5倍まで。試合が始まって5秒たつと使える。<b>1試合に1回だけ</b>。指さしている間に打たれると、一本にはならないが技が取り消される（使ったことになる）</li></ul></div>
   <div><h3>操作</h3><ul><li><kbd>←</kbd><kbd>→</kbd> 移動（すばやく2回でステップ。せいは2回目を押しっぱなしでダッシュ）　<kbd>J</kbd> 面　<kbd>K</kbd> 胴　<kbd>L</kbd>/<kbd>↑</kbd> 面を防ぐ構え　<kbd>;</kbd>/<kbd>↓</kbd> 胴を防ぐ構え　<kbd>I</kbd>/<kbd>Space</kbd> 必殺技</li><li>スマホは画面下のボタン</li><li>通信対戦では、画面下のボタンか <kbd>1</kbd>〜<kbd>6</kbd> で相手にエモートを送れる</li><li>ステージは横に広く、画面が二人を追いかけてスクロールする。離れられるのは画面の幅まで</li><li>先に二本取ったほうの勝ち。通信対戦は部屋をつくった人が左側</li></ul></div>
 </section>
 </div>
@@ -140,10 +140,10 @@ const W=960,H=480,FL=448,CW=340,CH=310,AX=150,AY=306,SC=.86;
 const NAMES={oji:'じじい',kid:'せい',cab:'きゃびん',kaa:'かあか',chi:'ちち',tet:'てつお'},BASE={oji:0,kid:8,cab:16,kaa:24,chi:32,tet:40};
 const ST={kid:{sp:3.4,bk:2.8,ms:15,ds:9,rm:230,rd:200},oji:{sp:3.2,bk:2.8,ms:13,ds:8,rm:235,rd:196},cab:{sp:4.2,bk:4.8,ms:12,ds:8,rm:230,rd:188,ctr:1},kaa:{sp:2.7,bk:2.3,ms:19,ds:12,rm:247,rd:194},chi:{sp:3.3,bk:2.8,ms:15,ds:9,rm:203,rd:204,lunge:80},tet:{sp:3.0,bk:2.6,ms:23,ds:17,rm:280,rd:260}};
 const st=q=>ST[q.c]||ST.kid;
-const ACTS=['idle','walk','guard','guardd','men','dou','stun','hit','win','sp','tired','step','dash','ctr'];
+const ACTS=['idle','walk','guard','guardd','men','dou','stun','hit','win','sp','tired','step','dash','ctr','trk','dizzy'];
 const rec=q=>q.c==='kid'?.55:q.c==='cab'?.85:q.c==='oji'?.9:q.c==='tet'?1.2:1,STEPF=12;
 const $=id=>document.getElementById(id);
-const atlas=new Image(),spImg=new Image(),petImg=new Image(),inkImg=new Image(),ojiImg=new Image(),jumpImg=new Image(),joImg=new Image(),baImg=new Image(),ctImg=new Image();let ready=false;joImg.src='jodan.webp';baImg.src='barrier.webp';ctImg.src='counter.webp';jumpImg.src='chijump.webp';ojiImg.src='oji.webp';ojiImg.onload=()=>{if(ready)thumbs()};
+const atlas=new Image(),spImg=new Image(),petImg=new Image(),inkImg=new Image(),ojiImg=new Image(),jumpImg=new Image(),joImg=new Image(),baImg=new Image(),ctImg=new Image(),trImg=new Image();let ready=false;joImg.src='jodan.webp';baImg.src='barrier.webp';ctImg.src='counter.webp';trImg.src='truck.webp';jumpImg.src='chijump.webp';ojiImg.src='oji.webp';ojiImg.onload=()=>{if(ready)thumbs()};
 const OW=480,OAX=240,ojiOk=()=>ojiImg.complete&&ojiImg.naturalWidth>0;
 /* じじいは竹刀が長いので幅の広い専用の絵を使う */
 function drawFrame(g,f){if(f===34&&jumpImg.complete&&jumpImg.naturalWidth){g.drawImage(jumpImg,-240,-376);return}if(f<8&&ojiOk())g.drawImage(ojiImg,(f%4)*OW,(f>>2)*CH,OW,CH,-OAX,-AY,OW,CH);else g.drawImage(atlas,(f%4)*CW,(f>>2)*CH,CW,CH,-AX,-AY,CW,CH)}
@@ -288,14 +288,16 @@ function newMatch(ch,stg){S={mn:++mno,ph:'ready',tm:100,msg:'一本目',sub:'',c
 function fx(k,x){S.ev=++evc;S.ek=k;S.ex=x}
 function resetPos(){S.pr=S.ct=null;S.p.forEach((q,i)=>{q.x=i?X1:X0;q.a='idle';q.t=0;q.hd=0;q.cf=0;if(q.c==='oji')q.cd=0/* じじいは毎本、必殺技が満タンで始まる */})}
 const RND=['一本目','二本目','三本目'];
-const SP={kid:{s:10,a:8,r:24,rch:290,n:'横一閃',row:0},oji:{s:8,a:18,r:22,rch:250,n:'連撃',row:1,cd:420},cab:{s:10,a:120,r:22,rch:0,n:'絶対防御',row:2},kaa:{s:12,a:10,r:10,rch:300,fly:240,n:'突き',row:3},chi:{s:45,a:0,r:44,rch:0,cd:300,n:'もふもふ突撃',row:4},tet:{s:20,a:10,r:26,rch:330,n:'インクぶちまけ',row:5}};
+const SP={kid:{s:10,a:8,r:24,rch:290,n:'横一閃',row:0},oji:{s:20,a:0,r:0,rch:0,n:'トラック暴走',row:1,cd:420},cab:{s:10,a:120,r:22,rch:0,n:'絶対防御',row:2},kaa:{s:12,a:10,r:10,rch:300,fly:240,n:'突き',row:3},chi:{s:45,a:0,r:44,rch:0,cd:300,n:'もふもふ突撃',row:4},tet:{s:20,a:10,r:26,rch:330,n:'インクぶちまけ',row:5}};
 /* もふもふ突撃が届く距離は、ちちの飛び込み面の1.5倍 */
 const PETR=Math.round((ST.chi.rm+ST.chi.lunge)*1.5);
 /* カウンターの絵（counter.webp の2〜8コマ目）が切りかわる時間。CTA[3] で斬る */
 const CTA=[7,16,22,30,41,52];
+/* じじいのトラック: 1コマに進む距離と、当たった相手が動けない時間 */
+const TRV=24,DIZ=50;
 const CF=300;
 const spd=q=>SP[q.c]||SP.kid,CD=600;
-const atkLen=q=>{if(q.a==='sp'&&(q.c==='chi'||q.c==='cab'))return null;const c=st(q);return q.a==='men'?[c.ms,6]:q.a==='dou'?[c.ds,6]:q.a==='sp'?[spd(q).s,spd(q).a]:null};
+const atkLen=q=>{if(q.a==='sp'&&(q.c==='chi'||q.c==='cab'||q.c==='oji'))return null;const c=st(q);return q.a==='men'?[c.ms,6]:q.a==='dou'?[c.ds,6]:q.a==='sp'?[spd(q).s,spd(q).a]:null};
 const actv=q=>{const L=atkLen(q);return !!L&&q.t>=L[0]&&q.t<L[0]+L[1]};
 /* きゃびんの絶対防御: バリアが出ている2秒間は、どんな攻撃も受け止める */
 const barr=q=>q.a==='sp'&&q.c==='cab'&&q.t>=SP.cab.s&&q.t<SP.cab.s+SP.cab.a;
@@ -303,7 +305,7 @@ const busy=q=>{if(q.a==='sp'&&q.c==='tet')return false;if(q.a==='sp'&&q.c==='kaa
 const mvk=q=>q.a==='sp'?'sp_'+q.c:q.a;
 const reach=q=>q.a==='men'?st(q).rm:q.a==='dou'?st(q).rd:spd(q).rch;
 /* 必殺技の相性: w=勝ち t=あいこ（書いてない組み合わせは先に当てたほうの勝ち） */
-const WIN={sp_kid:{men:'w',dou:'w'},sp_oji:{men:'w',dou:'t'},sp_kaa:{}};
+const WIN={sp_kid:{men:'w',dou:'w'},sp_kaa:{}};
 function rel(X,M){
   if(X==='sp_kaa')return M==='sp_kaa'?'t':'w';
   if(M==='sp_kaa')return 'l';
@@ -333,11 +335,30 @@ function upd(q,n){
     case 'dou':if(++q.t>=st(q).ds+6+Math.round(24*rec(q))){q.a='idle';q.t=0}break;
     case 'step':q.x+=q.sd*st(q).sp*2.6*(1-q.t/(STEPF+4));if(++q.t>=STEPF){q.a=q.c==='kid'&&(q.sd>0?n.r:n.l)?'dash':'idle';q.t=0}break;
     case 'dash':if(!(q.sd>0?n.r:n.l)){q.a='idle';q.t=0;break}if(n.m||n.d||n.g||n.h||n.s){q.a='idle';q.t=0;upd(q,n);break}q.x+=q.sd*st(q).sp*2.2;q.t++;break;
-    case 'sp':{const p=spd(q);if(q.c==='chi'&&q.t===p.s-1&&!S.pr)S.pr={x:q.x+q.f*60,d:q.f,o:S.p.indexOf(q),l:PETR-144};if(p.fly&&actv(q)&&!q.hd){const o=S.p[1-S.p.indexOf(q)];q.x+=q.f*Math.max(0,Math.min(p.fly/p.a,Math.abs(o.x-q.x)-150))}
+    case 'sp':{const p=spd(q);
+      if(q.c==='oji'){/* じじいが消えて、トラックが画面の端まで走る（q.tx はトラックの先頭） */
+        if(++q.t>=p.s){const o=S.p[1-S.p.indexOf(q)];q.a='trk';q.t=0;q.tx=q.x+q.f*60;q.te=Math.max(0,Math.min(WW,(q.x+o.x)/2+q.f*W/2))+q.f*470;fx('truck',q.x)}break}
+      if(q.c==='chi'&&q.t===p.s-1&&!S.pr)S.pr={x:q.x+q.f*60,d:q.f,o:S.p.indexOf(q),l:PETR-144};if(p.fly&&actv(q)&&!q.hd){const o=S.p[1-S.p.indexOf(q)];q.x+=q.f*Math.max(0,Math.min(p.fly/p.a,Math.abs(o.x-q.x)-150))}
       if(++q.t>=p.s+p.a+Math.round(p.r*rec(q))){if(q.c==='kaa'&&!q.hd){q.a='tired';q.du=120}else q.a='idle';q.t=0}break}
-    case 'stun':case 'tired':if(++q.t>=q.du){q.a='idle';q.t=0}break;
+    case 'trk':q.tx+=q.f*TRV;q.t++;break;
+    case 'stun':case 'tired':case 'dizzy':if(++q.t>=q.du){q.a='idle';q.t=0}break;
     default:q.t++;
   }
+}
+/* きゃびんの絶対防御が攻撃を受けたとき: 相手（k番目）をよろけさせて、カウンターに入る */
+function counter(k){const q=S.p[k],o=S.p[1-k];q.a='stun';q.t=0;q.du=90;o.a='ctr';o.t=0;o.hd=1;S.ct={i:1-k,n:CTA[3]};clampP();fx('block',(q.x+o.x)/2)}
+/* トラックの当たり判定。当たるとトラックが消えて、じじいが相手の前に出てくる */
+function trucks(){
+  const [a,b]=S.p;
+  if(a.a==='trk'&&b.a==='trk'&&a.tx>=b.tx){const m=(a.tx+b.tx)/2;a.x=Math.min(a.x,m-100);b.x=Math.max(b.x,m+100);S.p.forEach(q=>{q.a='dizzy';q.t=0;q.du=DIZ});clampP();fx('crash',m);S.msg='ガッシャーン！';S.mt=60;return true}
+  for(let i=0;i<2;i++){const q=S.p[i],o=S.p[1-i];if(q.a!=='trk')continue;
+    const g=(o.x-q.tx)*q.f;
+    if(g<20&&g>-110&&o.a!=='step'&&o.a!=='trk'){
+      const near=o.x-q.f*175;q.x=q.f>0?Math.max(q.x,near):Math.min(q.x,near);
+      if(barr(o)){counter(i);return true}
+      q.a='stun';q.t=0;q.du=8;o.a='dizzy';o.t=0;o.du=DIZ;clampP();fx('crash',o.x);S.msg='ドーン！';S.mt=50;return true}
+    if((q.te-q.tx)*q.f<=0){q.a='stun';q.t=0;q.du=18}}
+  return false;
 }
 function clampP(){
   const [a,b]=S.p;
@@ -386,7 +407,8 @@ function step(inp){
   if(S.ct){const c=S.p[S.ct.i],o=S.p[1-S.ct.i];if(c.t>=CTA[2])c.x+=c.f*Math.max(0,Math.min(40,Math.abs(o.x-c.x)-170));if(--S.ct.n<=0){const i=S.ct.i;S.ct=null;ippon(i,'counter')}return}
   const [a,b]=S.p,d=Math.abs(b.x-a.x);
   /* ステップ中は無敵（せいのダッシュは無敵ではない） */
-  const A=S.p.map((q,i)=>actv(q)&&!q.hd&&d<=reach(q)&&S.p[1-i].a!=='step');
+  if(trucks())return;
+  const A=S.p.map((q,i)=>actv(q)&&!q.hd&&d<=reach(q)&&S.p[1-i].a!=='step'&&S.p[1-i].a!=='trk');
   /* かあかの突きは、届いた瞬間にステップされていたら空振り */
   S.p.forEach((q,i)=>{if(q.a==='sp'&&q.c==='kaa'&&actv(q)&&!q.hd&&d<=reach(q)&&S.p[1-i].a==='step')q.t=spd(q).s+spd(q).a});
   for(let i=0;i<2;i++){const q=S.p[i],o=S.p[1-i];if(A[i]&&mvk(q)==='sp_tet'){q.hd=1;A[i]=false;if(barr(o)){fx('block',o.x+o.f*110);S.msg='インクをふせいだ！';S.mt=60;continue}o.cf=CF;o.cmap=null;fx('ink',o.x);S.msg='インクまみれ！';S.mt=70}}
@@ -400,7 +422,7 @@ function step(inp){
     if(!A[i])continue;const q=S.p[i],o=S.p[1-i],X=mvk(q);q.hd=1;
     let r='w';
     if(o.a==='sp'&&o.c==='chi'&&o.t<spd(o).s){o.a='stun';o.t=0;o.du=26;o.x-=o.f*40;clampP();fx('block',(a.x+b.x)/2);S.msg='技キャンセル！';S.mt=60;return}
-    if(barr(o)){q.a='stun';q.t=0;q.du=90;o.a='ctr';o.t=0;o.hd=1;S.ct={i:1-i,n:CTA[3]};fx('block',(a.x+b.x)/2);return}
+    if(barr(o)){counter(i);return}
     if(isG(o.a))r=X==='men'&&o.a==='guard'&&st(o).ctr?'ctr':vsGuard(X,o.a);
     else if(busy(o))r=rel(X,mvk(o));
     if(r==='w')return ippon(i,X);
@@ -408,8 +430,8 @@ function step(inp){
     if(r==='t'){o.hd=1;return clash()}
     q.a='stun';q.t=0;q.du=Math.round((r==='block'?32:26)*rec(q));q.x-=q.f*30;clampP();fx('block',(a.x+b.x)/2);return;
   }
-  if(S.pr&&!S.pr.h){const pr=S.pr,o=S.p[1-pr.o];pr.x+=pr.d*14;pr.l-=14;const g=(o.x-pr.x)*pr.d;if(g<130&&g>-70&&barr(o)){S.pr=null;fx('block',o.x+o.f*110);S.msg='もふもふをふせいだ！';S.mt=60}
-    else if(g<70&&g>-70&&o.a!=='step'){pr.h=1;pr.x=o.x-pr.d*40;S.p[pr.o].hd=1;fx('ippon',o.x);return ippon(pr.o,'sp')}if(pr.l<=0)S.pr=null}
+  if(S.pr&&!S.pr.h){const pr=S.pr,o=S.p[1-pr.o];pr.x+=pr.d*14;pr.l-=14;const g=(o.x-pr.x)*pr.d;if(g<130&&g>-70&&barr(o)){const k=pr.o;S.pr=null;counter(k);return}
+    else if(g<70&&g>-70&&o.a!=='step'&&o.a!=='trk'){pr.h=1;pr.x=o.x-pr.d*40;S.p[pr.o].hd=1;fx('ippon',o.x);return ippon(pr.o,'sp')}if(pr.l<=0)S.pr=null}
   if(S.mt>0&&--S.mt===0)S.msg='';
 }
 
@@ -423,10 +445,12 @@ function cpu(me,op){
   if(S.ph!=='fight'){ai.hold=ai.wait=0;return o}
   if(ai.hold>0){ai.hold--;o[ai.hk]=1;return o}
   if(me.a!=='idle'&&me.a!=='walk'&&!isG(me.a))return o;
+  if(op.a==='trk'){const g=(me.x-op.tx)*op.f;if(g>20&&g<150&&R()<.09){if(to>0)o.sr=1;else o.sl=1}else if(g<-110&&d>mM)go(to);return o}
+  if(me.c==='oji'&&!me.cd&&d>170&&R()<.008){o.s=1;return o}
   /* バリアが出ている相手には打たずに離れ、消えたところをねらう */
   if(barr(op)){if(op.t<SP.cab.s+SP.cab.a-12){if(d<mM+10)go(-to);else if(d>mM+50)go(to)}else if(d<mM)o.m=1;return o}
   if(me.c==='cab'&&!me.cd){
-    if(op.a==='sp'&&op.t<3&&(op.c==='chi'||op.c==='tet'||op.c==='kaa')&&d<560&&R()<.35){o.s=1;return o}
+    if(op.a==='sp'&&op.t<3&&(op.c==='chi'||op.c==='tet'||op.c==='kaa'||op.c==='oji')&&d<560&&R()<.12){o.s=1;return o}
     if(op.a==='men'&&op.t<st(op).ms-11&&d<oM+10&&R()<.12){o.s=1;return o}
     if(d<oM+30&&R()<.004){o.s=1;return o}}
   if(op.a==='men'&&op.t===6&&d<oM+30&&R()<.25){if(to>0)o.sl=1;else o.sr=1;return o}
@@ -436,7 +460,7 @@ function cpu(me,op){
   if(!me.cd&&d<=spd(me).rch+(spd(me).fly||0)*.8-10&&R()<(me.c==='kaa'?.004:.008)){o.s=1;return o}
   if(op.a==='men'&&op.t===7&&d<oM+25&&R()<.6){ai.hold=16+R()*14;ai.hk='g';o.g=1;return o}
   if(op.a==='dou'&&op.t===5&&d<oD+20&&R()<.3){ai.hold=12+R()*12;ai.hk='h';o.h=1;return o}
-  if((op.a==='stun'||(op.a==='men'&&op.t>st(op).ms+6)||(op.a==='dou'&&op.t>st(op).ds+7))&&d<mM){if(d<mD&&R()<.12){o.d=1;return o}if(d>=mD&&R()<.1){o.m=1;return o}}
+  if((op.a==='stun'||op.a==='dizzy'||(op.a==='men'&&op.t>st(op).ms+6)||(op.a==='dou'&&op.t>st(op).ds+7))&&d<mM){if(d<mD&&R()<.12){o.d=1;return o}if(d>=mD&&R()<.1){o.m=1;return o}}
   if(op.cf>0&&R()<.08){if(d<mD)o.d=1;else if(d<mM)o.m=1;else go(to);return o}
   if(op.a==='guard'&&d<mD&&R()<.05){o.d=1;return o}
   if(op.a==='guardd'&&d<mM&&R()<.05){o.m=1;return o}
@@ -546,6 +570,8 @@ function noise(dur,vol){const b=ac.createBuffer(1,ac.sampleRate*dur,ac.sampleRat
 function snd(k){if(!ac)return;try{
   if(k==='ippon'){noise(.14,.5);tone(220,60,.3,'sine',.5)}
   else if(k==='block'||k==='clash'){tone(1500,900,.09,'square',.12);tone(2100,1300,.07,'square',.06,.02)}
+  else if(k==='truck'){tone(415,415,.14,'square',.12);tone(523,523,.14,'square',.1);tone(415,415,.3,'square',.12,.2);tone(523,523,.3,'square',.1,.2);tone(70,130,.7,'sawtooth',.3)}
+  else if(k==='crash'){noise(.3,.5);tone(150,45,.35,'sawtooth',.35)}
   else if(k==='ink'){noise(.25,.35);tone(160,70,.25,'sine',.35)}
   else if(k==='emote'){tone(880,880,.07,'triangle',.18);tone(1320,1320,.1,'triangle',.18,.07)}
   else if(k==='start'){tone(660,660,.12,'triangle',.25);tone(990,990,.18,'triangle',.25,.13)}
@@ -564,6 +590,8 @@ function fxRun(){for(let i=FX.length-1;i>=0;i--){const e=FX[i],n=FXM[e.k].length
 function fxEvent(k,x){
   if(k==='ippon'){fxAdd('impact',x,FL-170,{s:1.8,d:22});const m=S.msg||'',b=m[0]==='面'?'bMen':m[0]==='胴'?'bDo':'bIppon';fxAdd(b,x,FL-170,{s:1.6,d:40,a:.85})}
   else if(k==='clash')fxAdd('clash',x,FL-200,{s:2.2,d:20});
+  else if(k==='crash')fxAdd('impact',x,FL-130,{s:2.4,d:24});
+  else if(k==='truck')fxAdd('dust',x,FL-40,{s:2.4,d:26});
   else if(k==='block')fxAdd('block',x,FL-200,{s:2.2,d:20});
 }
 function fxState(){
@@ -573,11 +601,11 @@ function fxState(){
     const once=(g,fn)=>{if(m.sig.indexOf(g)<0){m.sig+=g;fn()}};
     if(q.a==='men'&&q.t>=c.ms-2)once('m',()=>{fxAdd('arcMen',x+f*(c.rm-120),FL-200,{f,s:1.7,d:16});if(c.lunge)fxAdd('dust',x-f*20,FL-18,{s:1.1,f:-f,d:24})});
     if(q.a==='dou'&&q.t>=c.ds-1)once('d',()=>fxAdd('arcDo',x+f*(c.rd-110),FL-120,{f,s:1.1,d:16}));
+    if(q.a==='trk'&&q.t%5===0&&q.t!==m.tt){m.tt=q.t;fxAdd('dust',q.tx-f*400,FL-20,{s:1.3,f:-f,d:22})}
     if(q.a==='sp'){const p=SP[ch]||SP.kid;
       if(q.t<p.s&&q.t%6===0)fxAdd('aura',x,FL-120,{s:2.6,d:14,a:.8});
       if(q.t>=p.s)once('s',()=>{
         if(ch==='kid')fxAdd('bolt',x+f*150,FL-130,{f,s:2.6,d:24});
-        else if(ch==='oji')fxAdd('arcMulti',x+f*150,FL-150,{f,s:1.3,d:24});
         else if(ch==='kaa')fxAdd('wind',x+f*170,FL-140,{f,s:2.2,d:20});
       });
       if(p.fly&&q.t>=p.s&&q.t<p.s+p.a&&S.ph==='fight')once('f'+(q.t>>2),()=>fxAdd('dust',x-f*40,FL-18,{s:1.1,f:-f,d:20}))}
@@ -586,7 +614,7 @@ function fxState(){
 
 const parts=[];
 function spawn(k,x){
-  const n=k==='ippon'?26:k==='start'?0:k==='ink'?24:14,y=FL-150;
+  const n=k==='ippon'?26:k==='start'||k==='truck'?0:k==='ink'?24:14,y=FL-150;
   for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,v=2+Math.random()*(k==='ippon'?7:4);parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-1,l:28+Math.random()*16,c:k==='ippon'?(i%3?'#fff3b0':'#ffffff'):k==='ink'?(i%4?'#141018':'#3a3050'):'#ffe27a'})}
   if(k==='ippon')flash=10;
 }
@@ -600,12 +628,16 @@ function frameOf(q){
     case 'guard':case 'stun':return 5;
     case 'men':{const m=st(q).ms;return q.t<m*.6?1:q.t<m?2:q.t<m+17?F3(q):0}
     case 'dou':{const d=st(q).ds;return q.t<d+7?4:q.t<d+20?F3(q):0}
-    case 'hit':return 6;case 'win':return 7;default:return 0;
+    case 'hit':case 'dizzy':return 6;case 'win':return 7;default:return 0;
   }
 }
 function drawP(q,ch,i){if(!q)return;
   let f=frameOf(q)+(BASE[ch]||0),x=q.x,y=FL;
   if(q.a==='walk')y-=Math.abs(Math.sin(q.t*.25))*5;
+  if(q.a==='trk'){/* じじいは消えて、トラックだけを描く */
+    const by=FL+22-Math.abs(Math.sin(q.t*.9))*5;cx.save();cx.translate(q.tx,by);cx.scale(q.f*.88,.88);if(trImg.complete&&trImg.naturalWidth)cx.drawImage(trImg,-trImg.naturalWidth,-trImg.naturalHeight);else{cx.fillStyle='#eef1f4';cx.fillRect(-480,-250,480,220)}cx.restore();
+    cx.font='30px "DotGothic16",sans-serif';cx.textAlign='center';cx.lineWidth=5;cx.strokeStyle='#1a120c';cx.strokeText('ブォォーン!',q.tx-q.f*210,FL-296);cx.fillStyle='#fff';cx.fillText('ブォォーン!',q.tx-q.f*210,FL-296);return}
+  if(q.a==='dizzy'){x+=Math.sin(q.t*.6)*4;cx.font='26px "DotGothic16",sans-serif';cx.textAlign='center';cx.lineWidth=4;cx.strokeStyle='#1a120c';for(let k=0;k<4;k++){const w=q.t*.16+k*Math.PI/2,sx=x+Math.cos(w)*62,sy=FL-246+Math.sin(w)*14;cx.strokeText('★',sx,sy);cx.fillStyle='#ffd75e';cx.fillText('★',sx,sy)}}
   if(q.a==='stun')x+=Math.sin(q.t*1.9)*3;
   if(q.a==='hit')x-=q.f*Math.min(q.t,12)*1.5;
   if(q.a==='tired')x+=Math.sin(q.t*.4)*2;
@@ -879,12 +911,12 @@ function mkNet(role,name){return new Promise((res,rej)=>{
   peer.on('error',e=>{const t=e&&e.type;if(t==='peer-unavailable'&&!done){done=true;peer.destroy();rej({code:'部屋が見つかりません'});return}if(!done){done=true;peer.destroy();rej({code:t||'error'})}});
 })}
 /* ---------- 通信 ---------- */
-function ser(){return{ws:S.ws||[0,0],mn:S.mn||0,ra:rdy===S.mn?1:0,stg:S.stg||0,ph:S.ph,tm:S.tm,msg:S.msg||'',sub:S.sub||'',line:S.line||'',win:S.win===undefined?-1:S.win,ch:S.ch,ev:S.ev,ek:S.ek||'',ex:Math.round(S.ex||0),pr:S.pr?[Math.round(S.pr.x),S.pr.d,S.pr.h?999:S.pr.l]:null,p:S.p.map(q=>[Math.round(q.x),q.a,q.t,q.sc,q.f,q.cd,q.sd||0,q.cf||0])}}
+function ser(){return{ws:S.ws||[0,0],mn:S.mn||0,ra:rdy===S.mn?1:0,stg:S.stg||0,ph:S.ph,tm:S.tm,msg:S.msg||'',sub:S.sub||'',line:S.line||'',win:S.win===undefined?-1:S.win,ch:S.ch,ev:S.ev,ek:S.ek||'',ex:Math.round(S.ex||0),pr:S.pr?[Math.round(S.pr.x),S.pr.d,S.pr.h?999:S.pr.l]:null,p:S.p.map(q=>[Math.round(q.x),q.a,q.t,q.sc,q.f,q.cd,q.sd||0,q.cf||0,q.a==='trk'?Math.round(q.tx):0])}}
 function deser(s){
   if(!s||!Array.isArray(s.p)||s.p.length!==2||!Array.isArray(s.ch))return null;
   const ch=s.ch.map(c=>NAMES[c]?c:'kid'),num=v=>Number.isFinite(+v)?+v:0,str=v=>String(v||'').slice(0,16);
-  return{ws:[0,1].map(i=>clampW(Array.isArray(s.ws)?s.ws[i]:0)),mn:num(s.mn),ra:s.ra===1,stg:Math.max(0,Math.min(STAGES.length-1,Math.floor(num(s.stg)))),ph:str(s.ph),tm:num(s.tm),msg:str(s.msg),sub:str(s.sub),line:String(s.line||'').slice(0,40),pr:Array.isArray(s.pr)?{x:num(s.pr[0]),d:num(s.pr[1])<0?-1:1,l:num(s.pr[2])}:null,win:[0,1].includes(s.win)?s.win:-1,ch,ev:num(s.ev),ek:['ippon','block','clash','start','ink'].includes(s.ek)?s.ek:'',ex:num(s.ex),
-    p:s.p.map((a,i)=>({x:Math.max(0,Math.min(WW,num(a&&a[0]))),a:ACTS.includes(a&&a[1])?a[1]:'idle',t:num(a&&a[2]),sc:Math.min(2,num(a&&a[3])),f:i?-1:1,c:ch[i],cd:Math.max(0,num(a&&a[5])),sd:Math.sign(num(a&&a[6])),cf:Math.max(0,Math.min(CF,num(a&&a[7])))}))};
+  return{ws:[0,1].map(i=>clampW(Array.isArray(s.ws)?s.ws[i]:0)),mn:num(s.mn),ra:s.ra===1,stg:Math.max(0,Math.min(STAGES.length-1,Math.floor(num(s.stg)))),ph:str(s.ph),tm:num(s.tm),msg:str(s.msg),sub:str(s.sub),line:String(s.line||'').slice(0,40),pr:Array.isArray(s.pr)?{x:num(s.pr[0]),d:num(s.pr[1])<0?-1:1,l:num(s.pr[2])}:null,win:[0,1].includes(s.win)?s.win:-1,ch,ev:num(s.ev),ek:['ippon','block','clash','start','ink','truck','crash'].includes(s.ek)?s.ek:'',ex:num(s.ex),
+    p:s.p.map((a,i)=>({x:Math.max(0,Math.min(WW,num(a&&a[0]))),a:ACTS.includes(a&&a[1])?a[1]:'idle',t:num(a&&a[2]),sc:Math.min(2,num(a&&a[3])),f:i?-1:1,c:ch[i],cd:Math.max(0,num(a&&a[5])),sd:Math.sign(num(a&&a[6])),cf:Math.max(0,Math.min(CF,num(a&&a[7]))),tx:num(a&&a[8])}))};
 }
 function others(){try{return net?net.peers().filter(p=>!p.sameTab):[]}catch(e){return[]}}
 
