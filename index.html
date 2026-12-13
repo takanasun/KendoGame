@@ -104,6 +104,11 @@ kbd{border:1px solid #6d4a30;border-radius:4px;padding:0 5px;background:#2d1e14;
   <div><button data-k="l" aria-label="左へ">◀</button><button data-k="r" aria-label="右へ">▶</button></div>
   <div><button class="g" data-k="g">構</button><button class="d" data-k="d">胴</button><button class="m" data-k="m">面</button><button class="s" data-k="s">技</button></div>
 </div>
+<section class="panel hide" id="roomch">
+  <h2>キャラを変える<small style="color:var(--mut);font-size:14px">（次の試合から）</small></h2>
+  <div class="row opp" id="rchs"><button data-c="kid">せい</button><button data-c="oji">じじい</button><button data-c="cab">きゃびん</button><button data-c="kaa">かあか</button><button data-c="chi">ちち</button><button data-c="tet">てつお</button></div>
+  <p class="note" id="rchNote"></p>
+</section>
 <section class="help">
   <div><h3>三すくみ</h3><ul><li><b>面</b>：遠くまで届くが出が遅い。胴の間合いの外から勝てる</li><li><b>胴</b>：出が速く、構えをくぐって打てる。届く距離は短い</li><li><b>構え</b>（押しっぱなし）：面を受け止め、相手をよろけさせる</li><li><b>かあか</b>：足も打ちもゆっくりだけど、間合いは少し広い</li><li><b>きゃびん</b>：足と打ちが速く、構えで面を受けると<b>返し面</b>で一本</li></ul></div>
   <div><h3>必殺技（10秒に1回・得点板の下のゲージ）</h3><ul><li><b>せい「横一閃」</b>：横に長いリーチ。面と胴に勝つ</li><li><b>じじい「連撃」</b>：少し遠くまで届き、7秒ごとに使える。構えと面に勝つ。胴・必殺技とはあいこ</li><li><b>きゃびん「昇り斬り」</b>：下から斬り上げ。胴と構えに勝つ。面とはあいこ</li><li><b>かあか「突き」</b>：すべてに勝つ。外すと2秒動けない</li><li><b>てつお「インクぶちまけ」</b>：浴びた相手は5秒間、どのボタンを押しても何が起きるか分からなくなる（構えでも防げない）</li><li><b>ちち</b>：面は前に大きく跳んで打つ飛び込み面。遠くから届くが、跳んでいる間はスキだらけ</li><li><b>ちち「もふもふ突撃」</b>：0.75秒指さしてから、犬とうさぎが突っ込んで、どんな行動にも勝つ。<b>1試合に1回だけ</b>。指さしている間に打たれると、一本にはならないが技が取り消される（使ったことになる）</li></ul></div>
@@ -117,7 +122,7 @@ kbd{border:1px solid #6d4a30;border-radius:4px;padding:0 5px;background:#2d1e14;
 const cv=document.getElementById('cv'),cx=cv.getContext('2d');
 const W=960,H=480,FL=448,CW=340,CH=310,AX=150,AY=306,SC=.86;
 const NAMES={oji:'じじい',kid:'せい',cab:'きゃびん',kaa:'かあか',chi:'ちち',tet:'てつお'},BASE={oji:0,kid:8,cab:16,kaa:24,chi:32,tet:40};
-const ST={kid:{sp:3.4,bk:2.8,ms:15,ds:6,rm:215,rd:178},oji:{sp:3.2,bk:2.8,ms:15,ds:6,rm:220,rd:180},cab:{sp:4.2,bk:4.8,ms:12,ds:5,rm:215,rd:178,ctr:1},kaa:{sp:2.7,bk:2.3,ms:19,ds:9,rm:232,rd:194},chi:{sp:3.3,bk:2.8,ms:15,ds:6,rm:188,rd:178,lunge:80},tet:{sp:3.0,bk:2.6,ms:20,ds:11,rm:236,rd:222}};
+const ST={kid:{sp:3.4,bk:2.8,ms:15,ds:6,rm:215,rd:200},oji:{sp:3.2,bk:2.8,ms:15,ds:6,rm:220,rd:196},cab:{sp:4.2,bk:4.8,ms:12,ds:5,rm:215,rd:188,ctr:1},kaa:{sp:2.7,bk:2.3,ms:19,ds:9,rm:232,rd:194},chi:{sp:3.3,bk:2.8,ms:15,ds:6,rm:188,rd:204,lunge:80},tet:{sp:3.0,bk:2.6,ms:20,ds:11,rm:236,rd:228}};
 const st=q=>ST[q.c]||ST.kid;
 const ACTS=['idle','walk','guard','men','dou','stun','hit','win','sp','tired','step','dash'];
 const rec=q=>q.c==='kid'?.55:q.c==='cab'?.85:q.c==='oji'?.9:q.c==='tet'?1.2:1,STEPF=12;
@@ -523,7 +528,7 @@ function fxState(){
     if(S.ph!=='fight'&&S.ph!=='ippon')return;
     const once=(g,fn)=>{if(m.sig.indexOf(g)<0){m.sig+=g;fn()}};
     if(q.a==='men'&&q.t>=c.ms-2)once('m',()=>{fxAdd('arcMen',x+f*95,FL-200,{f,s:1.7,d:16});if(c.lunge)fxAdd('dust',x-f*20,FL-18,{s:1.1,f:-f,d:24})});
-    if(q.a==='dou'&&q.t>=c.ds-1)once('d',()=>fxAdd('arcDo',x+f*110,FL-120,{f,s:1.3,d:16}));
+    if(q.a==='dou'&&q.t>=c.ds-1)once('d',()=>fxAdd('arcDo',x+f*(c.rd-110),FL-120,{f,s:1.1,d:16}));
     if(q.a==='sp'){const p=SP[ch]||SP.kid;
       if(q.t<p.s&&q.t%6===0)fxAdd('aura',x,FL-120,{s:2.6,d:14,a:.8});
       if(q.t>=p.s)once('s',()=>{
@@ -637,7 +642,11 @@ function show(p){
   ['menu','wait','endp'].forEach(id=>$(id).classList.toggle('hide',id!==p));
   $('pad').classList.toggle('hide',!(p==='play'&&(coarse||innerWidth<700)));
   $('bQuit').classList.toggle('hide',p==='menu');
+  $('roomch').classList.toggle('hide',p==='menu'||!(mode==='host'||mode==='guest'));syncChars();
 }
+function syncChars(){document.querySelectorAll('.char').forEach(c=>c.classList.toggle('on',c.dataset.c===sel));document.querySelectorAll('#rchs button').forEach(c=>c.classList.toggle('on',c.dataset.c===sel));
+  const n=$('rchNote');if(n)n.textContent=mode==='host'?'「もう一度」を押すと、選んだキャラで次の試合が始まります。':mode==='guest'?'部屋をつくった人が「もう一度」を押すと、選んだキャラで次の試合が始まります。':''}
+document.querySelectorAll('#rchs button').forEach(b=>b.addEventListener('click',()=>{sel=b.dataset.c;lastSent='';syncChars()}));
 let stgSel='rand';const pickStage=()=>stgSel==='rand'?Math.floor(Math.random()*STAGES.length):+stgSel;
 document.querySelectorAll('#stgs button').forEach(b=>b.addEventListener('click',()=>{stgSel=b.dataset.s;document.querySelectorAll('#stgs button').forEach(c=>c.classList.toggle('on',c===b));demo();camX=WW/2-W/2}));
 let opp='rand';const KEYS=['kid','oji','cab','kaa','chi','tet'];
@@ -651,7 +660,11 @@ function thumbs(){document.querySelectorAll('.char').forEach(b=>{const c=b.query
 function status(s){$('st').textContent=s}
 
 $('bCpu').onclick=()=>{au();mode='cpu';lsrc=src();newMatch(chs(true));show('play');status('CPU戦');cv.focus()};
-$('bAgain').onclick=()=>{au();lsrc=src();gsrc=src();newMatch(S.ch,S.stg);show('play')};
+$('bAgain').onclick=()=>{au();lsrc=src();gsrc=src();
+  /* おまかせのステージ・CPUの相手は、試合ごとに選び直す */
+  if(mode==='host'){const g=others().find(p=>p.presence&&p.presence.r==='g');newMatch([sel,g&&NAMES[g.presence.c]?g.presence.c:S.ch[1]],pickStage())}
+  else newMatch([sel,pickOpp(true)],pickStage());
+  show('play')};
 async function leave(){const n=net;net=null;hostSeen=false;if(n){try{await n.leave()}catch(e){}}}
 function toMenu(){leave();mode='menu';demo();show('menu');status('')}
 $('bMenu').onclick=toMenu;$('bQuit').onclick=toMenu;$('bCancel').onclick=toMenu;
@@ -723,7 +736,7 @@ function loop(now){
   if(mode==='cpu'||mode==='host'){while(acc>=DT){acc-=DT;tick()}}else acc=0;
   if(mode==='host'&&net){net.presence({r:'h',s:ser()}).catch(()=>{})}
   if(mode==='guest'&&net){
-    const inp={l:keys.l,r:keys.r,g:keys.g,m:cnt.m,d:cnt.d,s:cnt.s,sl:cnt.sl,sr:cnt.sr},js=JSON.stringify(inp);
+    const inp={l:keys.l,r:keys.r,g:keys.g,m:cnt.m,d:cnt.d,s:cnt.s,sl:cnt.sl,sr:cnt.sr},js=JSON.stringify(inp)+sel;
     if(js!==lastSent){lastSent=js;net.presence({r:'g',c:sel,i:inp}).catch(()=>{})}
     const h=others().find(p=>p.presence&&p.presence.r==='h'),st=h&&deser(h.presence.s);
     if(st){S=st;hostSeen=true}else if(hostSeen){hostSeen=false;demo()}
