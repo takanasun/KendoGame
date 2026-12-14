@@ -34,7 +34,7 @@ h1 .ver{font-size:13px;letter-spacing:0;color:var(--mut);margin-left:6px;white-s
 canvas#cv{display:block;width:100%;aspect-ratio:2/1;image-rendering:pixelated;touch-action:none}
 .hide{display:none!important}
 </style>
-<header><h1>剣道 <span>二本</span>勝負<small class="ver">v1.9</small></h1><div id="st"></div><button id="bBgm" aria-expanded="false" aria-controls="vol">音量</button><button id="bQuit" class="hide">メニュー</button></header>
+<header><h1>剣道 <span>二本</span>勝負<small class="ver">v1.10</small></h1><div id="st"></div><button id="bBgm" aria-expanded="false" aria-controls="vol">音量</button><button id="bQuit" class="hide">メニュー</button></header>
 <div id="vol" class="hide"><label for="vBgm">BGM</label><input id="vBgm" type="range" min="0" max="100" step="5"><output id="oBgm"></output><label for="vSe">効果音</label><input id="vSe" type="range" min="0" max="100" step="5"><output id="oSe"></output></div>
 <div class="stage"><canvas id="cv" width="960" height="480"></canvas></div>
 
@@ -129,7 +129,7 @@ kbd{border:1px solid #6d4a30;border-radius:4px;padding:0 5px;background:#2d1e14;
 </section>
 <section class="help">
   <div><h3>三すくみ</h3><ul><li><b>面</b>：遠くまで届くが出が遅い。胴の間合いの外から勝てる</li><li><b>胴</b>：出が速い。届く距離は短い</li><li><b>面を防ぐ構え</b>（押しっぱなし）：面を受け止め、相手をよろけさせる。胴には負ける</li><li><b>胴を防ぐ構え</b>（押しっぱなし）：胴を受け止め、相手をよろけさせる。面には負ける</li><li><b>ステップ</b>：ステップしている間は、どんな技も当たらない</li><li><b>かあか</b>：足も打ちもゆっくりだけど、間合いは少し広い</li><li><b>きゃびん</b>：足と打ちが速く、面を防ぐ構えで面を受けると<b>返し面</b>で一本</li></ul></div>
-  <div><h3>必殺技（10秒に1回・得点板の下のゲージ）</h3><ul><li><b>せい「横一閃」</b>：横に長いリーチ。面と胴に勝つ</li><li><b>じじい「トラック暴走」</b>：じじいが消えて、トラックが1画面ぶん走る。当たった相手は少しのあいだ動けなくなり、じじいが目の前に出てくる。どちらの構えでも防げて、ステップでもよけられる</li><li><b>きゃびん「絶対防御」</b>：2秒間バリアをはって、面・胴・必殺技・インク・犬とうさぎまで全部ふせぐ。インクのほかは、<b>カウンター</b>で一本を取り返す。出している間は動けない。出す瞬間と、消えた直後はスキがある</li><li><b>かあか「突き」</b>：前に飛びながら突く。面・胴・必殺技に勝つが、外すと2秒動けない。どちらの構えでも防げて、ステップでもよけられる</li><li><b>てつお「インクぶちまけ」</b>：浴びた相手は5秒間、歩くことしかできなくなる（打つ・構え・ステップ・必殺技が全部だめ）。どちらの構えでも防げて、ステップでもよけられる</li><li><b>LM「ダブルコーラ」</b>：コーラは2杯。必殺技ボタン1回で1杯ずつ浴びせる。1杯目が当たると15秒間<b>鈍足</b>。その間に2杯目が当たると<b>死の宣告</b>で、10秒後に一本を取られる（先に一本を取れば助かる）。鈍足が切れたあとの2杯目は、また鈍足になるだけ。どちらの構えでも防げて、ステップでもよけられる</li><li><b>なんぽ</b>：ゲージを2本ためられる（1本10秒。1本たまった状態で始まる）。1本なら<b>「ワイヤー・プル」</b>で、遠くの相手を目の前まで引き寄せて少しのあいだ動けなくする。2本なら<b>「ハイボルテージ・ショック」</b>で、感電させてスパナで一本。どちらも構えで防げて、ステップでもよけられる</li><li><b>ちち</b>：面は前に大きく跳んで打つ飛び込み面。遠くから届くが、跳んでいる間はスキだらけ</li><li><b>ちち「もふもふ突撃」</b>：0.75秒指さしてから、犬とうさぎが突っ込んで、どんな行動にも勝つ。届くのは飛び込み面の1.8倍まで。試合が始まって5秒たつと使える。<b>1試合に1回だけ</b>。指さしている間に打たれると、一本にはならないが技が取り消される（使ったことになる）</li></ul></div>
+  <div><h3>必殺技（10秒に1回・得点板の下のゲージ）</h3><ul><li><b>せい「横一閃」</b>：横に長いリーチ。面と胴に勝つ</li><li><b>じじい「トラック暴走」</b>：じじいが消えて、トラックが1画面ぶん走る。当たった相手は少しのあいだ動けなくなり、じじいが目の前に出てくる。どちらの構えでも防げて、ステップでもよけられる</li><li><b>きゃびん「絶対防御」</b>：2秒間バリアをはって、面・胴・必殺技・インク・犬とうさぎまで全部ふせぐ。インクのほかは、<b>カウンター</b>で一本を取り返す。出している間は動けない。出す瞬間と、消えた直後はスキがある</li><li><b>かあか「突き」</b>：前に飛びながら突く。面・胴・必殺技に勝つが、外すと2秒動けない。どちらの構えでも防げて、ステップでもよけられる</li><li><b>てつお「インクぶちまけ」</b>：浴びた相手は5秒間、歩くことしかできなくなる（打つ・構え・ステップ・必殺技が全部だめ）。どちらの構えでも防げて、ステップでもよけられる</li><li><b>LM「ダブルコーラ」</b>：コーラ1杯でゲージを半分使う。2杯とも使いきったら、満タンにたまるまで出せない。1杯当たると15秒間<b>鈍足</b>。その間にもう1杯当たると<b>死の宣告</b>で、10秒後に一本を取られる（先に一本を取れば助かる）。鈍足が切れたあとなら、また鈍足になるだけ。どちらの構えでも防げて、ステップでもよけられる</li><li><b>なんぽ</b>：ゲージを2本ためられる（1本10秒。1本たまった状態で始まる）。1本なら<b>「ワイヤー・プル」</b>で、遠くの相手を目の前まで引き寄せて少しのあいだ動けなくする。2本なら<b>「ハイボルテージ・ショック」</b>で、感電させてスパナで一本。どちらも構えで防げて、ステップでもよけられる</li><li><b>ちち</b>：面は前に大きく跳んで打つ飛び込み面。遠くから届くが、跳んでいる間はスキだらけ</li><li><b>ちち「もふもふ突撃」</b>：0.75秒指さしてから、犬とうさぎが突っ込んで、どんな行動にも勝つ。届くのは飛び込み面の1.8倍まで。試合が始まって5秒たつと使える。<b>1試合に1回だけ</b>。指さしている間に打たれると、一本にはならないが技が取り消される（使ったことになる）</li></ul></div>
   <div><h3>操作</h3><ul><li><kbd>←</kbd><kbd>→</kbd> 移動（すばやく2回でステップ。せいは2回目を押しっぱなしでダッシュ）　<kbd>J</kbd> 面　<kbd>K</kbd> 胴　<kbd>L</kbd>/<kbd>↑</kbd> 面を防ぐ構え　<kbd>;</kbd>/<kbd>↓</kbd> 胴を防ぐ構え　<kbd>I</kbd>/<kbd>Space</kbd> 必殺技</li><li>スマホは画面下のボタン</li><li>通信対戦では、画面下のボタンか <kbd>1</kbd>〜<kbd>6</kbd> で相手にエモートを送れる</li><li>ステージは横に広く、画面が二人を追いかけてスクロールする。離れられるのは画面の幅まで</li><li>先に二本取ったほうの勝ち。通信対戦は部屋をつくった人が左側</li></ul></div>
 </section>
 </div>
@@ -307,9 +307,11 @@ const TRV=24,TRD=W,DIZ=50;
    GA=1本ぶん、WP=引き寄せる時間、WS=引き寄せられた相手が動けない時間、ZT=感電してからスパナで打つまで */
 const GA=600,WP=14,WS=32,ZT=52;
 const stock=q=>Math.floor((GA*2-q.cd)/GA);
-const canSp=q=>!q.used&&(q.c==='nan'?stock(q)>=1:!q.cd);
-/* LMのダブルコーラ: 鈍足の長さ（15秒）、死の宣告までの長さ（10秒）、鈍足中の速さ、2杯目が出せるまで */
-const SLOW=900,DOOM=600,SLOWK=.55,CUP2=60;
+/* LMはコーラ1杯でゲージを半分使う。2杯目まで使いきったら（cn===2）、満タンになるまで出せない */
+const CUP=300,colaOk=q=>q.cd<=CUP&&!(q.cn===2&&q.cd>0);
+const canSp=q=>!q.used&&(q.c==='nan'?stock(q)>=1:q.c==='lm'?colaOk(q):!q.cd);
+/* LMのダブルコーラ: 鈍足の長さ（15秒）、死の宣告までの長さ（10秒）、鈍足中の速さ */
+const SLOW=900,DOOM=600,SLOWK=.55;
 const CF=300;
 const spd=q=>SP[q.c]||SP.kid,CD=600;
 const atkLen=q=>{if(q.a==='sp'&&(q.c==='chi'||q.c==='cab'||q.c==='oji'))return null;const c=st(q);return q.a==='men'?[c.ms,6]:q.a==='dou'?[c.ds,6]:q.a==='sp'?[spd(q).s,spd(q).a]:null};
@@ -338,7 +340,7 @@ function upd(q,n){
   const sk=q.sw>0?SLOWK:1;
   switch(q.a){
     case 'idle':case 'walk':{
-      if(n.s&&canSp(q)){q.a='sp';q.t=0;q.hd=0;if(q.c==='nan'){q.cn=Math.min(2,stock(q));q.cd+=GA*q.cn}else q.cd=spd(q).cd||CD;if(q.c==='chi')q.used=1;if(q.c==='lm'){/* 2杯あって、1回で1杯。2杯目を使うとゲージがためなおし */q.cn=q.cn===1?2:1;if(q.cn===1)q.cd=CUP2}break}
+      if(n.s&&canSp(q)){q.a='sp';q.t=0;q.hd=0;if(q.c==='nan'){q.cn=Math.min(2,stock(q));q.cd+=GA*q.cn}else if(q.c==='lm'){q.cd+=CUP;q.cn=q.cd>CUP?2:1}else q.cd=spd(q).cd||CD;if(q.c==='chi')q.used=1;break}
       if(n.sl||n.sr){q.a='step';q.t=0;q.sd=n.sr?1:-1;break}
       if(n.g||n.h){q.a=n.g?'guard':'guardd';q.t=0;break}
       if(n.m){q.a='men';q.t=0;q.hd=0;break}
@@ -441,7 +443,7 @@ function step(inp){
     q.hd=1;A[i]=false;S.mt=70;
     if(barr(o)||isG(o.a)){fx('block',o.x+o.f*(barr(o)?110:60));S.msg='コーラをふせいだ！';continue}
     /* 鈍足の間にもう1杯当たると死の宣告。鈍足が切れていたら、また鈍足になるだけ */
-    if(q.cn===2&&o.sw>0&&!(o.dm>0)){o.dm=DOOM;o.sw=SLOW;fx('doom',o.x);S.msg='死の宣告…';}
+    if(o.sw>0&&!(o.dm>0)){o.dm=DOOM;o.sw=SLOW;fx('doom',o.x);S.msg='死の宣告…';}
     else{o.sw=SLOW;fx('cola',o.x);S.msg='コーラで鈍足！'}}
   for(let i=0;i<2;i++){const q=S.p[i],o=S.p[1-i];if(A[i]&&mvk(q)==='sp_tet'){q.hd=1;A[i]=false;if(barr(o)){fx('block',o.x+o.f*110);S.msg='インクをふせいだ！';S.mt=60;continue}if(isG(o.a)){fx('block',o.x+o.f*60);S.msg='インクをふせいだ！';S.mt=60;continue}o.cf=CF;fx('ink',o.x);S.msg='インクまみれ！';S.mt=70}}
   if(A[0]&&A[1]){
@@ -494,7 +496,7 @@ function cpu(me,op){
   if(d>260&&R()<.006){if(to>0)o.sr=1;else o.sl=1;return o}
   if(me.c==='chi'&&!me.cd&&!me.used&&d<PETR-30&&R()<.004){o.s=1;return o}
   if(me.c==='nan'&&canSp(me)&&d<400&&d>(stock(me)>1?0:mM)&&R()<(stock(me)>1?.02:.006)){o.s=1;return o}
-  if(me.c!=='nan'&&!me.cd&&d<=spd(me).rch+(spd(me).fly||0)*.8-10&&R()<(me.c==='kaa'?.004:me.c==='lm'?.015:.008)){o.s=1;return o}
+  if(me.c!=='nan'&&canSp(me)&&d<=spd(me).rch+(spd(me).fly||0)*.8-10&&R()<(me.c==='kaa'?.004:me.c==='lm'?.015:.008)){o.s=1;return o}
   if(op.a==='men'&&op.t===7&&d<oM+25&&R()<.6){ai.hold=16+R()*14;ai.hk='g';o.g=1;return o}
   if(op.a==='dou'&&op.t===5&&d<oD+20&&R()<.3){ai.hold=12+R()*12;ai.hk='h';o.h=1;return o}
   if((op.a==='stun'||op.a==='dizzy'||(op.a==='men'&&op.t>st(op).ms+6)||(op.a==='dou'&&op.t>st(op).ds+7))&&d<mM){if(d<mD&&R()<.12){o.d=1;return o}if(d>=mD&&R()<.1){o.m=1;return o}}
@@ -731,7 +733,7 @@ function hud(){
     cx.fillStyle=i?'#f4f1ea':'#d2372e';cx.fillRect(i?W/2+6:W/2-14,18,8,34);
     cx.font='24px "DotGothic16",sans-serif';cx.textAlign=al;cx.fillStyle='#f6efe4';
     cx.fillText(NAMES[S.ch[i]],i?sx+12:sx-12,44);
-    const cdv=S.p[i].cd||0,bw=150,bx=i?W/2+20:W/2-20-bw;cx.fillStyle='#3a2a1e';cx.fillRect(bx,62,bw,8);cx.fillStyle=S.ch[i]==='nan'?(cdv>GA?'#8d6a4a':cdv?'#f2c14e':Math.floor(Date.now()/250)%2?'#4fd8ff':'#d8f7ff'):cdv?'#8d6a4a':(Math.floor(Date.now()/250)%2?'#f2c14e':'#fff2b0');const fw=bw*Math.max(0,1-cdv/((SP[S.ch[i]]||{}).cd||CD));cx.fillRect(i?bx:bx+bw-fw,62,fw,8);if(S.ch[i]==='nan'){cx.fillStyle='#1a120c';cx.fillRect(bx+bw/2-2,60,4,12)}
+    const cdv=S.p[i].cd||0,bw=150,bx=i?W/2+20:W/2-20-bw;cx.fillStyle='#3a2a1e';cx.fillRect(bx,62,bw,8);cx.fillStyle=S.ch[i]==='lm'?(!colaOk(S.p[i])?'#8d6a4a':cdv?'#f2c14e':Math.floor(Date.now()/250)%2?'#f2c14e':'#fff2b0'):S.ch[i]==='nan'?(cdv>GA?'#8d6a4a':cdv?'#f2c14e':Math.floor(Date.now()/250)%2?'#4fd8ff':'#d8f7ff'):cdv?'#8d6a4a':(Math.floor(Date.now()/250)%2?'#f2c14e':'#fff2b0');const fw=bw*Math.max(0,1-cdv/((SP[S.ch[i]]||{}).cd||CD));cx.fillRect(i?bx:bx+bw-fw,62,fw,8);if(S.ch[i]==='nan'||S.ch[i]==='lm'){cx.fillStyle='#1a120c';cx.fillRect(bx+bw/2-2,60,4,12)}
     for(let k=0;k<2;k++){const cxp=i?W/2+170+k*30:W/2-170-k*30;cx.beginPath();cx.arc(cxp,35,10,0,7);cx.lineWidth=3;cx.strokeStyle='#f2c14e';cx.stroke();if(S.p[i].sc>k){cx.fillStyle='#f2c14e';cx.fill()}}
   });
 }
