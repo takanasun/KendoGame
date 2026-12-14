@@ -34,7 +34,7 @@ h1 .ver{font-size:13px;letter-spacing:0;color:var(--mut);margin-left:6px;white-s
 canvas#cv{display:block;width:100%;aspect-ratio:2/1;image-rendering:pixelated;touch-action:none}
 .hide{display:none!important}
 </style>
-<header><h1>剣道 <span>二本</span>勝負<small class="ver">v1.10</small></h1><div id="st"></div><button id="bBgm" aria-expanded="false" aria-controls="vol">音量</button><button id="bQuit" class="hide">メニュー</button></header>
+<header><h1>剣道 <span>二本</span>勝負<small class="ver">v1.11</small></h1><div id="st"></div><button id="bBgm" aria-expanded="false" aria-controls="vol">音量</button><button id="bQuit" class="hide">メニュー</button></header>
 <div id="vol" class="hide"><label for="vBgm">BGM</label><input id="vBgm" type="range" min="0" max="100" step="5"><output id="oBgm"></output><label for="vSe">効果音</label><input id="vSe" type="range" min="0" max="100" step="5"><output id="oSe"></output></div>
 <div class="stage"><canvas id="cv" width="960" height="480"></canvas></div>
 
@@ -129,7 +129,7 @@ kbd{border:1px solid #6d4a30;border-radius:4px;padding:0 5px;background:#2d1e14;
 </section>
 <section class="help">
   <div><h3>三すくみ</h3><ul><li><b>面</b>：遠くまで届くが出が遅い。胴の間合いの外から勝てる</li><li><b>胴</b>：出が速い。届く距離は短い</li><li><b>面を防ぐ構え</b>（押しっぱなし）：面を受け止め、相手をよろけさせる。胴には負ける</li><li><b>胴を防ぐ構え</b>（押しっぱなし）：胴を受け止め、相手をよろけさせる。面には負ける</li><li><b>ステップ</b>：ステップしている間は、どんな技も当たらない</li><li><b>かあか</b>：足も打ちもゆっくりだけど、間合いは少し広い</li><li><b>きゃびん</b>：足と打ちが速く、面を防ぐ構えで面を受けると<b>返し面</b>で一本</li></ul></div>
-  <div><h3>必殺技（10秒に1回・得点板の下のゲージ）</h3><ul><li><b>せい「横一閃」</b>：横に長いリーチ。面と胴に勝つ</li><li><b>じじい「トラック暴走」</b>：じじいが消えて、トラックが1画面ぶん走る。当たった相手は少しのあいだ動けなくなり、じじいが目の前に出てくる。どちらの構えでも防げて、ステップでもよけられる</li><li><b>きゃびん「絶対防御」</b>：2秒間バリアをはって、面・胴・必殺技・インク・犬とうさぎまで全部ふせぐ。インクのほかは、<b>カウンター</b>で一本を取り返す。出している間は動けない。出す瞬間と、消えた直後はスキがある</li><li><b>かあか「突き」</b>：前に飛びながら突く。面・胴・必殺技に勝つが、外すと2秒動けない。どちらの構えでも防げて、ステップでもよけられる</li><li><b>てつお「インクぶちまけ」</b>：浴びた相手は5秒間、歩くことしかできなくなる（打つ・構え・ステップ・必殺技が全部だめ）。どちらの構えでも防げて、ステップでもよけられる</li><li><b>LM「ダブルコーラ」</b>：コーラ1杯でゲージを半分使う。2杯とも使いきったら、満タンにたまるまで出せない。1杯当たると15秒間<b>鈍足</b>。その間にもう1杯当たると<b>死の宣告</b>で、10秒後に一本を取られる（先に一本を取れば助かる）。鈍足が切れたあとなら、また鈍足になるだけ。どちらの構えでも防げて、ステップでもよけられる</li><li><b>なんぽ</b>：ゲージを2本ためられる（1本10秒。1本たまった状態で始まる）。1本なら<b>「ワイヤー・プル」</b>で、遠くの相手を目の前まで引き寄せて少しのあいだ動けなくする。2本なら<b>「ハイボルテージ・ショック」</b>で、感電させてスパナで一本。どちらも構えで防げて、ステップでもよけられる</li><li><b>ちち</b>：面は前に大きく跳んで打つ飛び込み面。遠くから届くが、跳んでいる間はスキだらけ</li><li><b>ちち「もふもふ突撃」</b>：0.75秒指さしてから、犬とうさぎが突っ込んで、どんな行動にも勝つ。届くのは飛び込み面の1.8倍まで。試合が始まって5秒たつと使える。<b>1試合に1回だけ</b>。指さしている間に打たれると、一本にはならないが技が取り消される（使ったことになる）</li></ul></div>
+  <div><h3>必殺技（10秒に1回・得点板の下のゲージ）</h3><ul><li><b>せい「横一閃」</b>：横に長いリーチ。面と胴に勝つ</li><li><b>じじい「トラック暴走」</b>：じじいが消えて、トラックが1画面ぶん走る。当たった相手は少しのあいだ動けなくなり、じじいが目の前に出てくる。どちらの構えでも防げて、ステップでもよけられる</li><li><b>きゃびん「絶対防御」</b>：2秒間バリアをはって、面・胴・必殺技・インク・犬とうさぎまで全部ふせぐ。インクのほかは、<b>カウンター</b>で一本を取り返す。出している間は動けない。出す瞬間と、消えた直後はスキがある</li><li><b>かあか「突き」</b>：前に飛びながら突く。面・胴・必殺技に勝つが、外すと2秒動けない。どちらの構えでも防げて、ステップでもよけられる</li><li><b>てつお「インクぶちまけ」</b>：浴びた相手は5秒間、歩くことしかできなくなる（打つ・構え・ステップ・必殺技が全部だめ）。どちらの構えでも防げて、ステップでもよけられる</li><li><b>LM「ダブルコーラ」</b>：コーラ1杯でゲージを半分使う（6秒で満タン）。2杯とも使いきったら、満タンにたまるまで出せない。1杯当たると15秒間<b>鈍足</b>。その間にもう1杯当たると<b>死の宣告</b>で、10秒後に一本を取られる（先に一本を取れば助かる）。鈍足が切れたあとなら、また鈍足になるだけ。どちらの構えでも防げて、ステップでもよけられる</li><li><b>なんぽ</b>：ゲージを2本ためられる（1本10秒。1本たまった状態で始まる）。1本なら<b>「ワイヤー・プル」</b>で、遠くの相手を目の前まで引き寄せて少しのあいだ動けなくする。2本なら<b>「ハイボルテージ・ショック」</b>で、感電させてスパナで一本。どちらも構えで防げて、ステップでもよけられる</li><li><b>ちち</b>：面は前に大きく跳んで打つ飛び込み面。遠くから届くが、跳んでいる間はスキだらけ</li><li><b>ちち「もふもふ突撃」</b>：0.75秒指さしてから、犬とうさぎが突っ込んで、どんな行動にも勝つ。届くのは飛び込み面の1.8倍まで。試合が始まって5秒たつと使える。<b>1試合に1回だけ</b>。指さしている間に打たれると、一本にはならないが技が取り消される（使ったことになる）</li></ul></div>
   <div><h3>操作</h3><ul><li><kbd>←</kbd><kbd>→</kbd> 移動（すばやく2回でステップ。せいは2回目を押しっぱなしでダッシュ）　<kbd>J</kbd> 面　<kbd>K</kbd> 胴　<kbd>L</kbd>/<kbd>↑</kbd> 面を防ぐ構え　<kbd>;</kbd>/<kbd>↓</kbd> 胴を防ぐ構え　<kbd>I</kbd>/<kbd>Space</kbd> 必殺技</li><li>スマホは画面下のボタン</li><li>通信対戦では、画面下のボタンか <kbd>1</kbd>〜<kbd>6</kbd> で相手にエモートを送れる</li><li>ステージは横に広く、画面が二人を追いかけてスクロールする。離れられるのは画面の幅まで</li><li>先に二本取ったほうの勝ち。通信対戦は部屋をつくった人が左側</li></ul></div>
 </section>
 </div>
@@ -140,7 +140,7 @@ kbd{border:1px solid #6d4a30;border-radius:4px;padding:0 5px;background:#2d1e14;
 const cv=document.getElementById('cv'),cx=cv.getContext('2d');
 const W=960,H=480,FL=448,CW=340,CH=310,AX=150,AY=306,SC=.86;
 const NAMES={oji:'じじい',kid:'せい',cab:'きゃびん',kaa:'かあか',chi:'ちち',tet:'てつお',lm:'LM',nan:'なんぽ'},BASE={oji:0,kid:8,cab:16,kaa:24,chi:32,tet:40,lm:48,nan:56};
-const ST={kid:{sp:3.4,bk:2.8,ms:15,ds:9,rm:230,rd:200},oji:{sp:3.2,bk:2.8,ms:13,ds:8,rm:235,rd:196},cab:{sp:4.2,bk:4.8,ms:12,ds:8,rm:230,rd:188,ctr:1},kaa:{sp:2.7,bk:2.3,ms:19,ds:12,rm:247,rd:194},chi:{sp:3.3,bk:2.8,ms:15,ds:9,rm:203,rd:204,lunge:80},tet:{sp:3.0,bk:2.6,ms:23,ds:17,rm:280,rd:260},lm:{sp:3.0,bk:2.6,ms:17,ds:11,rm:265,rd:235},nan:{sp:3.1,bk:2.7,ms:16,ds:10,rm:240,rd:215}};
+const ST={kid:{sp:3.4,bk:2.8,ms:15,ds:9,rm:230,rd:200},oji:{sp:3.2,bk:2.8,ms:13,ds:8,rm:235,rd:196},cab:{sp:4.2,bk:4.8,ms:12,ds:8,rm:230,rd:188,ctr:1},kaa:{sp:2.7,bk:2.3,ms:19,ds:12,rm:247,rd:194},chi:{sp:3.3,bk:2.8,ms:15,ds:9,rm:203,rd:204,lunge:80},tet:{sp:3.0,bk:2.6,ms:23,ds:17,rm:280,rd:260},lm:{sp:3.0,bk:2.6,ms:17,ds:11,rm:275,rd:245},nan:{sp:3.1,bk:2.7,ms:16,ds:10,rm:240,rd:215}};
 const st=q=>ST[q.c]||ST.kid;
 const ACTS=['idle','walk','guard','guardd','men','dou','stun','hit','win','sp','tired','step','dash','ctr','trk','dizzy','wire','pulled','zap'];
 const rec=q=>q.c==='kid'?.55:q.c==='cab'?.85:q.c==='oji'?.9:q.c==='tet'?1.2:q.c==='lm'?1.1:1,STEPF=12;
@@ -296,7 +296,7 @@ function newMatch(ch,stg){S={mn:++mno,ph:'ready',tm:100,msg:'一本目',sub:'',c
 function fx(k,x){S.ev=++evc;S.ek=k;S.ex=x}
 function resetPos(){S.pr=S.ct=S.wr=null;S.p.forEach((q,i)=>{q.x=i?X1:X0;q.a='idle';q.t=0;q.hd=0;q.cf=q.sw=q.dm=0;})}
 const RND=['一本目','二本目','三本目'];
-const SP={kid:{s:10,a:8,r:24,rch:345,n:'横一閃',row:0},oji:{s:20,a:0,r:0,rch:0,n:'トラック暴走',row:1},cab:{s:10,a:120,r:22,rch:0,n:'絶対防御',row:2},kaa:{s:12,a:10,r:10,rch:300,fly:240,n:'突き',row:3},chi:{s:45,a:0,r:44,rch:0,cd:300,n:'もふもふ突撃',row:4},tet:{s:20,a:10,r:26,rch:330,n:'インクぶちまけ',row:5},lm:{s:16,a:10,r:22,rch:320,n:'ダブルコーラ',row:0},nan:{s:14,a:8,r:24,rch:420,n:'ワイヤー・プル',row:0,cd:1200}};
+const SP={kid:{s:10,a:8,r:24,rch:345,n:'横一閃',row:0},oji:{s:20,a:0,r:0,rch:0,n:'トラック暴走',row:1},cab:{s:10,a:120,r:22,rch:0,n:'絶対防御',row:2},kaa:{s:12,a:10,r:10,rch:300,fly:240,n:'突き',row:3},chi:{s:45,a:0,r:44,rch:0,cd:300,n:'もふもふ突撃',row:4},tet:{s:20,a:10,r:26,rch:330,n:'インクぶちまけ',row:5},lm:{s:16,a:10,r:22,rch:380,n:'ダブルコーラ',row:0,cd:360},nan:{s:14,a:8,r:24,rch:420,n:'ワイヤー・プル',row:0,cd:1200}};
 /* もふもふ突撃が届く距離は、ちちの飛び込み面の1.8倍 */
 const PETR=Math.round((ST.chi.rm+ST.chi.lunge)*1.8);
 /* カウンターの絵（counter.webp の2〜8コマ目）が切りかわる時間。CTA[3] で斬る */
@@ -307,8 +307,8 @@ const TRV=24,TRD=W,DIZ=50;
    GA=1本ぶん、WP=引き寄せる時間、WS=引き寄せられた相手が動けない時間、ZT=感電してからスパナで打つまで */
 const GA=600,WP=14,WS=32,ZT=52;
 const stock=q=>Math.floor((GA*2-q.cd)/GA);
-/* LMはコーラ1杯でゲージを半分使う。2杯目まで使いきったら（cn===2）、満タンになるまで出せない */
-const CUP=300,colaOk=q=>q.cd<=CUP&&!(q.cn===2&&q.cd>0);
+/* LMのゲージは6秒で満タン（CUPはその半分）。コーラ1杯で半分使う。2杯目まで使いきったら（cn===2）、満タンになるまで出せない */
+const CUP=180,colaOk=q=>q.cd<=CUP&&!(q.cn===2&&q.cd>0);
 const canSp=q=>!q.used&&(q.c==='nan'?stock(q)>=1:q.c==='lm'?colaOk(q):!q.cd);
 /* LMのダブルコーラ: 鈍足の長さ（15秒）、死の宣告までの長さ（10秒）、鈍足中の速さ */
 const SLOW=900,DOOM=600,SLOWK=.55;
@@ -480,7 +480,7 @@ function cpu(me,op){
   if(me.cf>0){ai.hold=ai.wait=0;go(-to);return o}
   if(ai.hold>0){ai.hold--;o[ai.hk]=1;return o}
   if(me.a!=='idle'&&me.a!=='walk'&&!isG(me.a))return o;
-  if(op.a==='sp'&&(op.c==='tet'&&op.t===9||op.c==='lm'&&op.t===7||op.c==='nan'&&op.t===6)&&d<(op.c==='nan'?430:345)&&!me.cf&&R()<.4){ai.hold=24;ai.hk=R()<.5?'g':'h';o[ai.hk]=1;return o}
+  if(op.a==='sp'&&(op.c==='tet'&&op.t===9||op.c==='lm'&&op.t===7||op.c==='nan'&&op.t===6)&&d<(op.c==='nan'?430:op.c==='lm'?395:345)&&!me.cf&&R()<.4){ai.hold=24;ai.hk=R()<.5?'g':'h';o[ai.hk]=1;return o}
   if(op.a==='trk'){const g=(me.x-op.tx)*op.f;if(g>20&&g<150&&R()<.14){if(R()<.5){if(to>0)o.sr=1;else o.sl=1}else{ai.hold=14;ai.hk=R()<.5?'g':'h';o[ai.hk]=1}}else if(g<-110&&d>mM)go(to);return o}
   if(me.c==='oji'&&!me.cd&&d>170&&d<TRD+60&&R()<.008){o.s=1;return o}
   if(me.dm>0&&d>mM-5&&R()<.5){go(to);return o}
@@ -699,8 +699,12 @@ function drawP(q,ch,i){if(!q)return;
       if(!hold){cx.fillStyle='#2b2f36';cx.fillRect(far-13,y0-11,26,22);cx.fillStyle='#b9c2cc';cx.fillRect(far+(q.f>0?13:-25),y0-8,12,4);cx.fillRect(far+(q.f>0?13:-25),y0+4,12,4)}cx.restore()}
     const k=q.a==='sp'?(q.t<p.s?8:q.t<p.s+p.a+8?9:0):q.a==='wire'?(q.cn===2?(q.t<ZT-10?10:11):9):q.a==='guard'?5:q.a==='guardd'?4:q.a==='step'?1:NAF[frameOf(q)];
     cx.save();cx.translate(x,y);cx.scale(q.f*SC,SC);drawNA(cx,k);cx.restore()}
-  else if(ch==='lm'){const p=SP.lm,k=q.a==='sp'?(q.t<p.s?10:q.t<p.s+p.a+14?(q.cn===2?9:8):0):q.a==='guard'?3:q.a==='guardd'?2:q.a==='step'?1:LMF[frameOf(q)];
-    cx.save();cx.translate(x,y);cx.scale(q.f*SC,SC);drawLM(cx,k);cx.restore()}
+  else if(ch==='lm'){const p=SP.lm,k=q.a==='sp'?(q.t<p.s?10:q.t<p.s+p.a+14?(q.cn===2?9:8):0):q.a==='guard'?3:q.a==='guardd'?2:q.a==='step'?1:q.a==='dou'?(q.t<ST.lm.ds+20?7:0):LMF[frameOf(q)];
+    cx.save();cx.translate(x,y);cx.scale(q.f*SC,SC);drawLM(cx,k);cx.restore();
+    /* 絵のコーラの先に、とどく距離までしぶきを飛ばす */
+    if(q.a==='sp'&&q.t>=p.s&&q.t<p.s+p.a+10){const u=Math.min(1,(q.t-p.s+2)/6),al=q.t<p.s+p.a?1:1-(q.t-p.s-p.a)/10;const o=S.p[1-i],end=Math.min(p.rch-40,o?Math.abs(o.x-x)-25:999);cx.save();cx.globalAlpha=al;
+      if(end>215)for(let j=0;j<34;j++){const v=((j*37)%34)/33,w=Math.sin(j*12.9)*.5+Math.sin(j*4.1)*.5,xx=x+q.f*(205+(end-205)*v*u),yy=FL-152+v*v*34*u+w*(8+26*v)+(q.t-p.s)*v*1.2,z=2.5+(j*7%5)*(1.5-.7*v);
+        cx.fillStyle=j%7===3?'#c9692f':j%2?'#8a3418':'#5e1f0e';cx.beginPath();cx.ellipse(xx,yy,z*1.7,z,w*.5*q.f,0,7);cx.fill()}cx.restore()}}
   else if(q.a==='sp'&&ch==='cab'&&baImg.complete&&baImg.naturalWidth){/* 0,1:出す 2,3:バリア（消える前は点滅） 4:くだける 5:戻り */
     const p=SP.cab,e=p.s+p.a,k=q.t<p.s/2?0:q.t<p.s?1:q.t<e-30?(q.t-p.s)%50<38?2:3:q.t<e?2+(Math.floor(q.t/5)%2):q.t<e+10?4:5;
     cx.save();cx.translate(x,y);cx.scale(q.f*SC,SC);cx.drawImage(baImg,k*380,0,380,388,-190,-350,380,388);cx.restore()}
